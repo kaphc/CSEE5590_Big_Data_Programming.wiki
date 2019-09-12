@@ -13,8 +13,9 @@ Therefore key-value pair looks like this<br>
 ((matrix name, row number, column number), matrix value)<br>
 Example: ((M, 0, 0), 1.0), ((M, 2, 1), 3.0)<br>
 #### Mapper Code
-1[](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-3/Documentation/1.PNG)<br>
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-3/Documentation/1.PNG)<br>
 #### 3. Reducer
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-3/Documentation/03.PNG)
 Coming to reducer part, this is where we are going to calculate the product matrix.<br>
 a. before multiply the matrix we need to change the order because order might be changed and we also dont know what has to be multiplied with what.<br>
 For Example: we have key-value pair like this for 3x2 and 2x3 matrices.<br>
@@ -25,6 +26,7 @@ b. so we change the matrix like this.<br>
 is changed to<br>
 ((A,1),1.0); ((A,2),2.0); ((A,3),2.0); ((B,1),1.0); ((B,2),2.0); ((B,3),0.0);<br> 
 c. Now we can multiply the value where key is same for A and B.<br>
+#### Reducer Code
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-3/Documentation/2.PNG)<br>
 #### 4. Job and Configuration Setup
 a. number of arguments should be exactly 2. one for input and one for output. if it is not of 2 then we can say it is error.<br>
