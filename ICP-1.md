@@ -26,4 +26,7 @@ Listing the files in a directory, one file present.<br>
 Appending the shakespeare.txt file to the existing word_list.txt which is present in the Hadoop.<br>
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-1/Documentation/1.png)
 ### Viewing output file HUE
+#### Hue(Hadoop User Interface):
+1. Hue is ano pen-source Web interface that supports Apache Hadoop and its ecosystem, licensed under the Apache v2 license.<br>
+2. Hue is an open source Analytics Workbench for browsing, querying and visualizing data.<br>
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-1/Documentation/2.png)
