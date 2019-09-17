@@ -12,7 +12,7 @@ Dataset: [https://umkc.app.box.com/s/m3i7oabkj00boxuiskv5d4aoklh85w3x](https://u
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/1.PNG)
 #### Step 2: Start hive from command shell.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/2.PNG)
-#### Step 3: Create table using the following command:<br>
+#### Step 3: Create table using the following command:<br>    
 create table petrol (distributer_id STRING, distributer_name STRING,
 amt_IN STRING, amt_OUT STRING, vol_IN INT, vol_OUT INT, year INT) row
 format delimited fields terminated by ',' stored as textfile;
