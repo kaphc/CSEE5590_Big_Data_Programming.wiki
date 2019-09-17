@@ -59,7 +59,7 @@ select * from petrol limit 10;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/13.PNG)
 #### Step 7: Executing queries: 
 #### 1)  Using the dataset list the total number of medals won by each country in swimming.
-select country, sum(total) from olymbic where sport="Swimming" group by country;
+#### select country, sum(total) from olymbic where sport="Swimming" group by country;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/14.PNG)
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/15.PNG)
 #### 2) Display real life number of medals India won year wise.select year,SUM(total) from olympicwhere country = “India” GROUP BY year
@@ -112,7 +112,7 @@ select country, sum(total) from olymbic where sport="Swimming" group by country;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/30.PNG)
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/31.PNG)
 ## BONUS
-List all the movies with its genre where the movie genre is Action or Drama and the average movie rating is in between 4.4 -4.9 and only the male users rate the movie.
+#### List all the movies with its genre where the movie genre is Action or Drama and the average movie rating is in between 4.4 -4.9 and only the male users rate the movie.
 => fill
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/32.PNG)
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/33.PNG)
