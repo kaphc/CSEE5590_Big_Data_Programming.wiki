@@ -1,4 +1,5 @@
 ### Objectives
+To see queries alone -> [click here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-4/Source/queries)
 1. [Create Hive Tables and Perform Queries for Use Case based on Petrol Data. See the Slides for details.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-4#1-create-hive-tables-and-perform-queries-for-use-case-based-on-petrol-data-see-the-slides-for-details)<br>
 Dataset: [https://umkc.app.box.com/s/7umnwj8u6rhtmegrqg13vgf1qs4qdtw0](https://umkc.app.box.com/s/7umnwj8u6rhtmegrqg13vgf1qs4qdtw0)<br>
 2. [Create Hive Tables and Perform Queries for Use Case based on Olympics Data. See the Slides for details.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-4#2-create-hive-tables-and-perform-queries-for-use-case-based-on-olympics-data-see-the-slides-for-details)<br>
