@@ -97,32 +97,24 @@ show tables;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/26.PNG)
 #### Step 6: To verify whether data has been loaded.<br>
 select * from movies limit 10;
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/13.PNG)
+select * from ratings limit 10;
+select * from users limit 10;
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/27.PNG)
 #### Step 7: Executing queries: 
-#### 1)  Using the dataset list the total number of medals won by each country in swimming.
+#### 1)  List all movies with genre of movie is “Action” and “Drama”.
 => fill
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/14.PNG)
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/15.PNG)
-#### 2) Display real life number of medals India won year wise.select year,SUM(total) from olympicwhere country = “India” GROUP BY year
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/28.PNG)
+#### 2) List movie ids of all movies with rating equal to 5.
 => fill
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/16.PNG)
-#### 3) Find the total number of medals each country won display the name along with total medals.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/29.PNG)
+#### 3) Find top 11 average rated "Action" movies with descending order of rating.
 => fill
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/17.PNG)
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/18.PNG)
-#### 4) Find the real life number of gold medals each country won.select country,SUM(gold) from olympic GROUP BY country;
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/30.PNG)
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/31.PNG)
+#### 4) List all the movies with its genre where the movie genre is Action or Drama and the average movie rating is in between 4.4 -4.9 and only the male users rate the movie.
 => fill
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/19.PNG)
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/20.PNG)
-#### 4) Find the real life number of gold medals each country won.select country,SUM(gold) from olympic GROUP BY country;
-=> fill
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/19.PNG)
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/20.PNG)
-#### 5) Which country got medals for Shooting, year wise classification?
-=> fill
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/21.PNG)
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/22.PNG)
-
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/32.PNG)
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/33.PNG)
 ### References
 1. Hadoop 2009: [http://www.slideshare.net/cloudera/hw09-hadoop-development-at-facebook-hive-and-hdfs](http://www.slideshare.net/cloudera/hw09-hadoop-development-at-facebook-hive-and-hdfs)
 2. Facebook Data Team: [http://www.slideshare.net/zshao/hive-data-warehousing-analytics-on-hadoop-presentation](http://www.slideshare.net/zshao/hive-data-warehousing-analytics-on-hadoop-presentation)
