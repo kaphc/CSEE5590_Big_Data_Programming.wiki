@@ -7,6 +7,7 @@ Dataset: [https://umkc.box.com/s/f918eea7k6mw6h7qiwj4b8im97c6hy84
 )<br>
 3. [Create Hive Tables and Perform Queries for Use Case based on Movielens dataset which has 3 datasets as movies, users and ratings.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-4#3-perform-the-following-tasks)<br>
 Dataset: [https://umkc.app.box.com/s/m3i7oabkj00boxuiskv5d4aoklh85w3x](https://umkc.app.box.com/s/m3i7oabkj00boxuiskv5d4aoklh85w3x)<br>
+4. [BONUS Question](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-4#bonus)
 ### 1. Create Hive Tables and Perform Queries for Use Case based on Petrol Data. See the Slides for details.<br>
 #### Step 1: Dataset used: Petrol.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/1.PNG)
@@ -22,7 +23,7 @@ Dataset: [https://umkc.app.box.com/s/m3i7oabkj00boxuiskv5d4aoklh85w3x](https://u
 #### load data local inpath '/home/cloudera/Downloads/ICP-4/petrol.txt' into table petrol;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/4.PNG)
 #### Step 6: To verify whether data has been loaded.<br>
-select * from petrol limit 10;
+#### select * from petrol limit 10;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/00.PNG)
 #### Step 7: Executing queries: 
 #### 1) In real life what is the total amount  of petrol in volume  sold by every distributor?
@@ -49,7 +50,7 @@ select * from petrol limit 10;
 #### show tables;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/12.PNG)
 #### Step 5: Load petrol data into the created table using the following command:<br>
-#### load data local inpath '/home/cloudera/Downloads/ICP-4/petrol.txt' into table petrol;
+#### load data local inpath '/home/cloudera/Downloads/ICP-4/petrol.txt' into table petrol;  
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/11.PNG)
 #### Step 6: To verify whether data has been loaded.<br>
 #### select * from olymbic limit 10;
@@ -71,14 +72,16 @@ select * from petrol limit 10;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/19.PNG)
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/20.PNG)
 #### 5) Find the real life number of gold medals each country won.select country,SUM(gold) from olympic GROUP BY country;
-#### select distinct(country), year from olymbic where total>0 and sport="Shooting" order by year;![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/19.PNG)
+#### select distinct(country), year from olymbic where total>0 and sport="Shooting" order by year;
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/19.PNG)
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/20.PNG)
 #### 5) Which country got medals for Shooting, year wise classification?
-=> fill
+#### select distinct(country), year from olymbic where total>0 and sport="Shooting" group by year;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/21.PNG)
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/22.PNG)
 ### 3. Perform the following tasks:<br>
-#### Step 1: Start hive from command shell.
+#### Step 1: Dataset used: movies.csv, ratings.csv, and users.txt
+#### Step 2: Start hive from command shell.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/2.PNG)
 #### Step 3: Create table using the following command:<br>
 #### create table movies (movieId INT, title STRING, genres STRING) row format delimited fields terminated by ',' stored as textfile;
@@ -102,9 +105,10 @@ select * from petrol limit 10;
 #### select title from movies where genres like "%Action%" and genres like "%Drama%";
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/28.PNG)
 #### 2) List movie ids of all movies with rating equal to 5.
+#### select movieId, rating from ratings where rating=5 limit 10;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/29.PNG)
 #### 3) Find top 11 average rated "Action" movies with descending order of rating.
-#### select * from (select movies.movieId, Avg(ratings.rating) as average from movies, ratings where movies.movieId = ratings.movieId and movies.genres like "%Action%" group by movies.movieId) as d order by average desc limit 10;
+#### select * from (select movies.movieId, Avg(ratings.rating) as average from movies, ratings where movies.movieId = ratings.movieId and movies.genres like "%Action%" group by movies.movieId) as d order by average desc limit 11;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/30.PNG)
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/31.PNG)
 ## BONUS
