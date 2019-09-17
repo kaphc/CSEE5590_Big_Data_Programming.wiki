@@ -1,11 +1,11 @@
 ### Objectives
 1. [Create Hive Tables and Perform Queries for Use Case based on Petrol Data. See the Slides for details.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-4#1-create-hive-tables-and-perform-queries-for-use-case-based-on-petrol-data-see-the-slides-for-details)<br>
 Dataset: [https://umkc.app.box.com/s/7umnwj8u6rhtmegrqg13vgf1qs4qdtw0](https://umkc.app.box.com/s/7umnwj8u6rhtmegrqg13vgf1qs4qdtw0)<br>
-2. Create Hive Tables and Perform Queries for Use Case based on Olympics Data. See the Slides for details.<br>
+2. [Create Hive Tables and Perform Queries for Use Case based on Olympics Data. See the Slides for details.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-4#2-create-hive-tables-and-perform-queries-for-use-case-based-on-olympics-data-see-the-slides-for-details)<br>
 Dataset: [https://umkc.box.com/s/f918eea7k6mw6h7qiwj4b8im97c6hy84
 ](https://umkc.box.com/s/f918eea7k6mw6h7qiwj4b8im97c6hy84
 )<br>
-3. Create Hive Tables and Perform Queries for Use Case based on Movielens dataset which has 3 datasets as movies, users and ratings.<br>
+3. [Create Hive Tables and Perform Queries for Use Case based on Movielens dataset which has 3 datasets as movies, users and ratings.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-4#3-perform-the-following-tasks)<br>
 Dataset: [https://umkc.app.box.com/s/m3i7oabkj00boxuiskv5d4aoklh85w3x](https://umkc.app.box.com/s/m3i7oabkj00boxuiskv5d4aoklh85w3x)<br>
 ### 1. Create Hive Tables and Perform Queries for Use Case based on Petrol Data. See the Slides for details.<br>
 #### Step 1: Dataset used: Petrol.
@@ -37,7 +37,7 @@ select * from petrol limit 10;
 #### 4) List all distributors who have 400 as difference, along with the year and the difference which they have in that year.
 #### select distributer_name, year from petrol where (vol_in - vol_out)>400;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/8.PNG)
-### [2. Create Hive Tables and Perform Queries for Use Case based on Olympics Data. See the Slides for details.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-4#2-create-hive-tables-and-perform-queries-for-use-case-based-on-olympics-data-see-the-slides-for-details)<br>
+### 2. Create Hive Tables and Perform Queries for Use Case based on Olympics Data. See the Slides for details.<br>
 #### Step 1: Dataset used: Petrol.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/9.PNG)
 #### Step 2: Start hive from command shell.
@@ -77,7 +77,7 @@ select * from petrol limit 10;
 => fill
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/21.PNG)
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/22.PNG)
-### [3. Perform the following tasks:](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-4#3-perform-the-following-tasks)<br>
+### 3. Perform the following tasks:<br>
 #### Step 1: Start hive from command shell.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/2.PNG)
 #### Step 3: Create table using the following command:<br>
