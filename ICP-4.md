@@ -114,7 +114,7 @@ Dataset: [https://umkc.app.box.com/s/m3i7oabkj00boxuiskv5d4aoklh85w3x](https://u
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/31.PNG)
 ## BONUS
 #### List all the movies with its genre where the movie genre is Action or Drama and the average movie rating is in between 4.4 -4.9 and only the male users rate the movie.
-=> fill
+#### select * from (select title,avg(rating) as average from movies,ratings,users where ratings.userId=users.user_id and users.gender='M' and movies.movieId=ratings.movieId and (genres like '%Action%' or genres like '%Drama%') group by title) as filtered where filtered.average between 4.4 AND 4.9 order by filtered.average desc;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/32.PNG)
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/33.PNG)
 ### References
