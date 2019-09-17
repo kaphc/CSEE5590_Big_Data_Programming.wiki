@@ -8,6 +8,7 @@ Dataset: [https://umkc.box.com/s/f918eea7k6mw6h7qiwj4b8im97c6hy84
 3. [Create Hive Tables and Perform Queries for Use Case based on Movielens dataset which has 3 datasets as movies, users and ratings.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-4#3-perform-the-following-tasks)<br>
 Dataset: [https://umkc.app.box.com/s/m3i7oabkj00boxuiskv5d4aoklh85w3x](https://umkc.app.box.com/s/m3i7oabkj00boxuiskv5d4aoklh85w3x)<br>
 4. [BONUS Question](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-4#bonus)
+5. [References](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-4#references)
 ### 1. Create Hive Tables and Perform Queries for Use Case based on Petrol Data. See the Slides for details.<br>
 #### Step 1: Dataset used: Petrol.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-4/Documentation/1.PNG)
