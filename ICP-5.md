@@ -109,19 +109,75 @@ mysql> select * from student_exported_from_hadoop;
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/111.PNG)
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/112.PNG)
-
-
-
-
-## Step :
-```
-[cloudera@quickstart ~]$ hadoop fs -ls
-```
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/15.PNG)
-
-
-
 ## 2. Create Hive Tables through HQL Script , Use Sqoop to import and export tables to Relational Databases
+## Create a table in HIVE
+## Step 1: List existing tables in HIVE:
+```
+hive> show tables;
+```
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/201.PNG)
+## Step 2: Create a new table called stocks:
+```
+hive> create table stocks
+(date STRING,
+val1 FLOAT,
+val2 FLOAT,
+val3 FLOAT,
+val4 FLOAT,
+total FLOAT,
+val5 FLOAT)
+row format delimited fields terminated by ',' stored as textfile;
+```
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/204.PNG)
+## Step 3: Verify whether table has been created:
+```
+hive> show tables;
+```
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/205.PNG)
+## Step 4: Load data from local csv file to the created hive table:
+```
+hive> load data local inpath '/home/cloudera/Downloads/stocks.csv' into table stocks;
+```
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/206.PNG)
+## Step 5: Verify whether the data has been imported:
+```
+hive> select * from stocks limit 10;
+```
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/207.PNG)
+## Step 6: Verify the table inside HDFS:
+```
+[cloudera@quickstart ~]$ hadoop fs -ls /user/hive/warehouse/
+```
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/208.PNG)
+## Create a table in MySQL
+## Step 7: Create a table in MySQL:
+```
+mysql> create table stocks
+(date VARCHAR(100),
+val1 FLOAT,
+val2 FLOAT,
+val3 FLOAT,
+val4 FLOAT,
+total FLOAT,
+val5 FLOAT,
+PRIMARY KEY(date));
+```
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/209.PNG)
+## Export hive table into MySQL
+## Step 8: Export hive table into created MySQL table using [sqoop](https://sqoop.apache.org/):
+```
+[cloudera@quickstart ~]$ sqoop export -- connect jdbc:mysql://localhost/ICP_5 
+--username root --password cloudera 
+--table stocks --m 1 
+--exported-dir /user/hive/warehouse/stocks
+```
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/210.PNG)
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/211.PNG)
+## Step 9: Verify the exported data from HDFS in MySQL:
+```
+mysql> select * from stocks limit 10;
+```
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/212.PNG)
 ## 3. Perform three queries from database
 ## 4. References
 1. [http://sqoop.apache.org/](http://sqoop.apache.org/)
