@@ -5,35 +5,35 @@
 3. [Perform three queries from databases.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#3perform-three-queries-from-database)<br>
 4. [References](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#references)
 ## Verifying Sqoop and MySQL installation
-## 1. Sqoop Verification<br>
+#### 1. Sqoop Verification<br>
 ```
 [cloudera@quickstart ~]$ sudo service mysqld start
 [cloudera@quickstart ~]$ myql -uroot -pcloudera
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/00.PNG)
-## 2. MySQL Verification<br>
+#### 2. MySQL Verification<br>
 ```
 [cloudera@quickstart ~]$ sqoop-version
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/01.PNG)
 ## 1. Use Sqoop to import and export mySQL Tables to HDFS.
-## Import MySQL tables into HDFS: Create a new table and import it to HDFS using sqoop.
-## Step 1: List databases already in MySQL:
+#### Import MySQL tables into HDFS: Create a new table and import it to HDFS using sqoop.
+#### Step 1: List databases already in MySQL:
 ```
 mysql> show databases;
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/02.PNG)
-## Step 2: Create a new database named ICP_5:
+#### Step 2: Create a new database named ICP_5:
 ```
 mysql> create database ICP_5;
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/03.PNG)
-## Step 3: Set the created database as your current database:
+#### Step 3: Set the created database as your current database:
 ```
 mysql> use ICP_5;
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/04.PNG)
-## Step 4: Create a new table called student:
+#### Step 4: Create a new table called student:
 ``` 
 mysql> create table student 
 (studentId INT NOT NULL,
@@ -44,7 +44,7 @@ tutorId INT,
 PRIMARY KEY(studentId)); 
 ``` 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/10.PNG)
-## Step 5: Insert some data into the student table:
+#### Step 5: Insert some data into the student table:
 NOTE: you will get error if you repeat the studentId because studentId is the primary key and it can't be null.
 ```
 mysql> insert into student values(1,'Albert','PHY',2.9,100);
@@ -53,12 +53,12 @@ mysql> insert into student values(3,'Tom','CS',3.23,101);
 mysql> insert into student values(4,'Jerry','CHEM',3.74,102);
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/11.PNG)
-## Step 6: Print the table and make sure the values are inserted:
+#### Step 6: Print the table and make sure the values are inserted:
 ```
 mysql> select * from student;
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/12.PNG)
-## Step 7: We have our table in mysql and now, we need to push it to the hdfs using [sqoop](https://sqoop.apache.org/) :
+#### Step 7: We have our table in mysql and now, we need to push it to the hdfs using [sqoop](https://sqoop.apache.org/) :
 ```
 [cloudera@quickstart ~]$ sqoop import -- connect jdbc:mysql://localhost/ICP_5 
 --username root --password cloudera 
@@ -66,7 +66,7 @@ mysql> select * from student;
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/13.PNG)
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/14.PNG)
-## Step 8: Check in the pushed folder in hdfs:
+#### Step 8: Check in the pushed folder in hdfs:
 ```
 [cloudera@quickstart ~]$ hadoop fs -ls
 ```
@@ -75,13 +75,13 @@ mysql> select * from student;
 [cloudera@quickstart ~]$ hadoop fs -ls student/
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/16.PNG)
-## Step 9: Print the content inside the pushed file: 
+#### Step 9: Print the content inside the pushed file: 
 ```
 [cloudera@quickstart ~]$ hadoop fs -cat student/*
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/17.PNG)
-## Export tables in HDFS to MySQL: Create a new table and export data in HDFS into MySQL using sqoop.
-## Step 10: Create a new table called student_exported_from_hadoop: 
+#### Export tables in HDFS to MySQL: Create a new table and export data in HDFS into MySQL using sqoop.
+#### Step 10: Create a new table called student_exported_from_hadoop: 
 ```
 mysql> use ICP_5;
 mysql> create table student_exported_from_hadoop
@@ -93,7 +93,7 @@ tutorId INT,
 PRIMARY KEY(studentId)); 
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/18.PNG)
-## Step 11: Export data from HDFS into MySQL:
+#### Step 11: Export data from HDFS into MySQL:
 ```
 [cloudera@quickstart ~]$ sqoop export -- connect jdbc:mysql://localhost/ICP_5 
 --username root --password cloudera 
@@ -101,7 +101,7 @@ PRIMARY KEY(studentId));
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/19.PNG)
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/110.PNG)
-## Step 12: Verify whether the hdfs data is successfully  exported to newly created table in MySQL:
+#### Step 12: Verify whether the hdfs data is successfully  exported to newly created table in MySQL:
 ```
 mysql> use ICP_5;
 mysql> show tables;
@@ -109,14 +109,14 @@ mysql> select * from student_exported_from_hadoop;
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/111.PNG)
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/112.PNG)
-## 2. Create Hive Tables through HQL Script , Use Sqoop to import and export tables to Relational Databases
-## Create a table in HIVE
-## Step 1: List existing tables in HIVE:
+## 2. Create Hive Tables, Use Sqoop to import and export tables to Relational Databases
+#### Create a table in HIVE
+#### Step 1: List existing tables in HIVE:
 ```
 hive> show tables;
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/201.PNG)
-## Step 2: Create a new table called stocks:
+#### Step 2: Create a new table called stocks:
 ```
 hive> create table stocks
 (date STRING,
@@ -129,28 +129,28 @@ val5 FLOAT)
 row format delimited fields terminated by ',' stored as textfile;
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/204.PNG)
-## Step 3: Verify whether table has been created:
+#### Step 3: Verify whether table has been created:
 ```
 hive> show tables;
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/205.PNG)
-## Step 4: Load data from local csv file to the created hive table:
+#### Step 4: Load data from local csv file to the created hive table:
 ```
 hive> load data local inpath '/home/cloudera/Downloads/stocks.csv' into table stocks;
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/206.PNG)
-## Step 5: Verify whether the data has been imported:
+#### Step 5: Verify whether the data has been imported:
 ```
 hive> select * from stocks limit 10;
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/207.PNG)
-## Step 6: Verify the table inside HDFS:
+#### Step 6: Verify the table inside HDFS:
 ```
 [cloudera@quickstart ~]$ hadoop fs -ls /user/hive/warehouse/
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/208.PNG)
-## Create a table in MySQL
-## Step 7: Create a table in MySQL:
+#### Create a table in MySQL
+#### Step 7: Create a table in MySQL:
 ```
 mysql> create table stocks
 (date VARCHAR(100),
@@ -163,8 +163,8 @@ val5 FLOAT,
 PRIMARY KEY(date));
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/209.PNG)
-## Export hive table into MySQL
-## Step 8: Export hive table into created MySQL table using [sqoop](https://sqoop.apache.org/):
+#### Export hive table into MySQL
+#### Step 8: Export hive table into created MySQL table using [sqoop](https://sqoop.apache.org/):
 ```
 [cloudera@quickstart ~]$ sqoop export -- connect jdbc:mysql://localhost/ICP_5 
 --username root --password cloudera 
@@ -173,7 +173,7 @@ PRIMARY KEY(date));
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/210.PNG)
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/211.PNG)
-## Step 9: Verify the exported data from HDFS in MySQL:
+#### Step 9: Verify the exported data from HDFS in MySQL:
 ```
 mysql> select * from stocks limit 10;
 ```
