@@ -1,13 +1,13 @@
 ## Objectives
-### [INSTALLATION: Verifying Sqoop and MySQL installation](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#verifying-sqoop-and-mysql-installation)<br>
-To see commands alone -> [Click Here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Source/verfiying_sqoop_and_mysql_installation.txt)
-### [1. Use Sqoop to import and export mySQL Tables to HDFS.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#1-use-sqoop-to-import-and-export-mysql-tables-to-hdfs)<br>
-To see commands alone -> [Click Here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Source/question1.txt)
-### [2. Create Hive Tables through HQL Script , Use Sqoop to import and export tables to Relational Databases.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#2-create-hive-tables-use-sqoop-to-import-and-export-tables-to-relational-databases)<br>
-To see commands alone -> [Click Here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Source/question2.txt)
-### [3. Perform three queries from databases.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#3-perform-three-queries-from-database)<br>
-To see commands alone -> [Click Here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Source/question3.txt)
-### [4. References](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#4-references)<br>
+**[1. INSTALLATION: Verifying Sqoop and MySQL installation](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#verifying-sqoop-and-mysql-installation)**<br>
+To see commands alone -> [Click Here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Source/verfiying_sqoop_and_mysql_installation.txt)<br>
+**[2. Use Sqoop to import and export mySQL Tables to HDFS.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#1-use-sqoop-to-import-and-export-mysql-tables-to-hdfs)**<br>
+To see commands alone -> [Click Here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Source/question1.txt)<br>
+**[3. Create Hive Tables through HQL Script , Use Sqoop to import and export tables to Relational Databases.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#2-create-hive-tables-use-sqoop-to-import-and-export-tables-to-relational-databases)**<br>
+To see commands alone -> [Click Here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Source/question2.txt)<br>
+**[4. Perform three queries from databases.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#3-perform-three-queries-from-database)**<br>
+To see commands alone -> [Click Here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Source/question3.txt)<br>
+**[5. References](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#4-references)**<br>
 ## Verifying Sqoop and MySQL installation
 #### 1. Sqoop Verification<br>
 ```
