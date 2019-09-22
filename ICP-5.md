@@ -9,6 +9,7 @@
 3. [Perform three queries from databases.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#3perform-three-queries-from-database)<br>
 4. [References](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#references)
 ## 1. Use Sqoop to import and export mySQL Tables to HDFS.
+## Import MySQL tables into HDFS: Create a new table and import it to HDFS using sqoop.
 ## Step 1: List databases already in MySQL:
 ```
 mysql> show databases;
@@ -66,16 +67,52 @@ mysql> select * from student;
 [cloudera@quickstart ~]$ hadoop fs -ls student/
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/16.PNG)
-## Step 9: OUTPUT 1: Print the content inside the pushed file: 
+## Step 9: Print the content inside the pushed file: 
 ```
 [cloudera@quickstart ~]$ hadoop fs -cat student/*
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/17.PNG)
-## Step : 
+## Export tables in HDFS to MySQL: Create a new table and export data in HDFS into MySQL using sqoop.
+## Step 10: Create a new table called student_exported_from_hadoop: 
 ```
-[cloudera@quickstart ~]$ 
+mysql> use ICP_5;
+mysql> create table student_exported_from_hadoop
+(studentId INT NOT NULL,
+studentName VARCHAR(20),
+major VARCHAR(20),
+gpa FLOAT,
+tutorId INT,
+PRIMARY KEY(studentId)); 
 ```
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/02.PNG)
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/18.PNG)
+## Step 11: Export data from HDFS into MySQL:
+```
+[cloudera@quickstart ~]$ sqoop export -- connect jdbc:mysql://localhost/ICP_5 
+--username root --password cloudera 
+--table student_exported_from_hadoop --m 1
+```
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/19.PNG)
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/110.PNG)
+## Step 12: Verify whether the hdfs data is successfully  exported to newly created table in MySQL:
+```
+mysql> use ICP_5;
+mysql> show tables;
+mysql> select * from student_exported_from_hadoop;
+```
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/111.PNG)
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/112.PNG)
+
+
+
+
+## Step :
+```
+[cloudera@quickstart ~]$ hadoop fs -ls
+```
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/15.PNG)
+
+
+
 ## 2. Create Hive Tables through HQL Script , Use Sqoop to import and export tables to Relational Databases
 ## 3. Perform three queries from database
 ## 4. References
