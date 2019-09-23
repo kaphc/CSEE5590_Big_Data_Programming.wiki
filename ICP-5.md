@@ -183,6 +183,65 @@ mysql> select * from stocks limit 10;
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/212.PNG)
 ## 3. Perform three queries from database
+### Query-1: Statistics Queries:
+#### What is Statistics?
+Statistics is the discipline that concerns the collection, organization, displaying, analysis, interpretation and presentation of data. In applying statistics to a scientific, industrial, or social problem, it is conventional to begin with a statistical population or a statistical model to be studied.
+#### Statistics Query Example: To select months where standard deviation of stocks are less than 1.5M.
+```
+SELECT month, 
+       standard_deviation 
+FROM   (SELECT Substr(date, 1, 7) AS month, 
+               Stddev(total)      AS standard_deviation 
+        FROM   stocks 
+        GROUP  BY Substr(date, 1, 7)) AS grouped_table 
+WHERE  standard_deviation < 1500000; 
+```
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/q1.PNG)
+### Query-2: WordCount Queries:
+#### What are WordCount Queries?
+If you want to get the number of words in a column like:
+1. count the length of the column
+2. count the spaces in column
+#### WordCount Query Example: Find months in the year between 1984 and 1986 where several stocks in that month are not recorded for all the days.
+```
+SELECT month, 
+       month_count 
+FROM   ( 
+                SELECT   Substr(date, 1, 7) AS MONTH, 
+                         Count(total)       AS month_count 
+                FROM     stocks 
+                WHERE    Substr(date, 1, 4) BETWEEN 1984 AND      1986 
+                GROUP BY Substr(date, 1, 7)) AS filtered_table 
+WHERE  (( 
+                     Substr(month, 6, 7) = 01 
+                            || Substr(month, 6, 7) = 03 
+                            || Substr(month, 6, 7) = 05 
+                            || Substr(month, 6, 7) = 07 
+                            || Substr(month, 6, 7) = 08 
+                            || Substr(month, 6, 7) = 10 
+                            || Substr(month, 6, 7) = 12) && month_count < 31) 
+              || ((Substr(month, 6, 7) = 02 
+              || Substr(month, 6, 7) = 04 
+              || Substr(month, 6, 7) = 06 
+              || Substr(month, 6, 7) = 09 
+              || Substr(month, 6, 7) = 11) && month_count < 30) ;
+```
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/q2.PNG)
+### Query-3: Identifying Pattern Queries:
+#### What are Identifying Pattern Queries?
+SQL pattern matching allows you to search for patterns in data if you don't know the exact word or phrase you are seeking. This kind of SQL query uses wildcard characters to match a pattern, rather than specifying it exactly. For example, you can use the wildcard "C%" to match any string beginning with a capital C.
+#### Identifying Pattern Query Example: To find years in the 21st century where the average of stocks is exactly 10M.
+```
+SELECT year, 
+       average 
+FROM   (SELECT Substr(date, 1, 4) AS year, 
+               Avg(total)         AS average 
+        FROM   stocks 
+        WHERE  date LIKE "20%" 
+        GROUP  BY Substr(date, 1, 4)) AS filtered_table 
+WHERE  average LIKE "10______.%"; 
+```
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/q3.PNG)
 ## 4. References
 1. [http://sqoop.apache.org/](http://sqoop.apache.org/)
 2. [https://www.tutorialspoint.com/sqoop/index.htm](https://www.tutorialspoint.com/sqoop/index.htm)
