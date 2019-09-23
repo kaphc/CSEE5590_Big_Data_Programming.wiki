@@ -20,7 +20,7 @@ To see commands alone -> [Click Here](https://github.com/kaphc/CSEE5590_Big_Data
 [cloudera@quickstart ~]$ sqoop-version
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/01.PNG)
-## 1. Use Sqoop to import and export mySQL Tables to HDFS.
+## 2. Use Sqoop to import and export mySQL Tables to HDFS.
 #### Import MySQL tables into HDFS: Create a new table and import it to HDFS using sqoop.
 #### Step 1: List databases already in MySQL:
 ```
