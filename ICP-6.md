@@ -5,7 +5,7 @@ Dataset Used: [films.csv](https://github.com/apache/lucene-solr/blob/master/solr
 #### 2. Books Dataset:
 Dataset Used: [books.csv](https://github.com/apache/lucene-solr/blob/master/solr/example/exampledocs/books.csv)<br>
 **ICP question: [Execute any 5 queries on the given dataset](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-6#2-execute-5-queries-on-the-books-dataset)**
-#### [3. References](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-6#3-references)
+#### 3. [References](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-6#3-references)
 ## 1. Execute 5 queries on the Film Dataset:
 ## 2. Execute 5 queries on the Books Dataset:
 ## 3. References:
