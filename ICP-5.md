@@ -1,14 +1,14 @@
 ## Objectives
-**[1. INSTALLATION: Verifying Sqoop and MySQL installation](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#verifying-sqoop-and-mysql-installation)**<br>
+**[1. INSTALLATION: Verifying Sqoop and MySQL installation](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#1-verifying-sqoop-and-mysql-installation)**<br>
 To see commands alone -> [Click Here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Source/verfiying_sqoop_and_mysql_installation.txt)<br>
-**[2. Use Sqoop to import and export mySQL Tables to HDFS.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#1-use-sqoop-to-import-and-export-mysql-tables-to-hdfs)**<br>
+**[2. Use Sqoop to import and export mySQL Tables to HDFS.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#2-use-sqoop-to-import-and-export-mysql-tables-to-hdfs)**<br>
 To see commands alone -> [Click Here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Source/question1.txt)<br>
-**[3. Create Hive Tables, Use Sqoop to import and export tables to Relational Databases.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#2-create-hive-tables-use-sqoop-to-import-and-export-tables-to-relational-databases)**<br>
+**[3. Create Hive Tables, Use Sqoop to import and export tables to Relational Databases.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#3-create-hive-tables-use-sqoop-to-import-and-export-tables-to-relational-databases)**<br>
 To see commands alone -> [Click Here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Source/question2.txt)<br>
-**[4. Perform three queries from databases.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#3-perform-three-queries-from-database)**<br>
+**[4. Perform three queries from databases.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#4-perform-three-queries-from-database)**<br>
 To see commands alone -> [Click Here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Source/question3.txt)<br>
-**[5. References](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#4-references)**<br>
-## Verifying Sqoop and MySQL installation
+**[5. References](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-5#5-references)**<br>
+## 1. Verifying Sqoop and MySQL installation
 #### 1. Sqoop Verification<br>
 ```
 [cloudera@quickstart ~]$ sudo service mysqld start
@@ -113,7 +113,7 @@ mysql> select * from student_exported_from_hadoop;
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/111.PNG)
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/112.PNG)
-## 2. Create Hive Tables, Use Sqoop to import and export tables to Relational Databases
+## 3. Create Hive Tables, Use Sqoop to import and export tables to Relational Databases
 #### Create a table in HIVE
 #### Step 1: List existing tables in HIVE:
 ```
@@ -182,11 +182,11 @@ PRIMARY KEY(date));
 mysql> select * from stocks limit 10;
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/212.PNG)
-## 3. Perform three queries from database
+## 4. Perform three queries from database
 ### Query-1: Statistics Queries:
 #### What is Statistics?
 Statistics is the discipline that concerns the collection, organization, displaying, analysis, interpretation and presentation of data. In applying statistics to a scientific, industrial, or social problem, it is conventional to begin with a statistical population or a statistical model to be studied.
-#### Statistics Query Example: To select months where standard deviation of stocks are less than 1.5M.
+#### Statistics Query Example: To select months where the standard deviation of stocks are less than 1.5M.
 ```
 SELECT month, 
        standard_deviation 
@@ -242,7 +242,7 @@ FROM   (SELECT Substr(date, 1, 4) AS year,
 WHERE  average LIKE "10______.%"; 
 ```
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-5/Documentation/q3.PNG)
-## 4. References
+## 5. References
 1. [http://sqoop.apache.org/](http://sqoop.apache.org/)
 2. [https://www.tutorialspoint.com/sqoop/index.htm](https://www.tutorialspoint.com/sqoop/index.htm)
 3. [https://hortonworks.com/apache/sqoop/#section_1](https://hortonworks.com/apache/sqoop/#section_1)
