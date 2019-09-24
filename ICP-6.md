@@ -39,10 +39,9 @@ Dataset Used: [books.csv](https://github.com/apache/lucene-solr/blob/master/solr
 ### To do fuzzy search on the word "hdsin".<br>
 ### Screen Shot - 1
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/240.PNG)<br>
-To do fuzzy search on the word "Georeg".<br>
+### To do fuzzy search on the word "Georeg".<br>
 ### Screen Shot - 2
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/241.PNG)<br>
-### To do fuzzy search on the word "George".<br>
 ### Screen Shot - 3
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/242.PNG)
 ## Query 5: Proximity search
