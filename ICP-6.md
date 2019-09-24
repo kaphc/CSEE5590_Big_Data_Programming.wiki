@@ -92,12 +92,3 @@ Dataset Used: [books.csv](https://github.com/apache/lucene-solr/blob/master/solr
 1. [http://www.lucenetutorial.com/lucene-vs-solr.html](http://www.lucenetutorial.com/lucene-vs-solr.html)<br>
 2. [https://lucene.apache.org/solr/](https://lucene.apache.org/solr/)<br>
 3. [https://lucene.apache.org/solr/guide/6_6/the-standard-query-parser.html](https://lucene.apache.org/solr/guide/6_6/the-standard-query-parser.html)<br>
-***
-
-***
-
-***
-
-***
-
-***
