@@ -6,14 +6,46 @@ Dataset Used: [films.csv](https://github.com/apache/lucene-solr/blob/master/solr
 Dataset Used: [books.csv](https://github.com/apache/lucene-solr/blob/master/solr/example/exampledocs/books.csv)<br>
 **ICP question: [Execute any 5 queries on the given dataset](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-6#2-execute-5-queries-on-the-books-dataset)**
 #### 3. [References](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-6#3-references)
-## 1. Execute 5 queries on the Film Dataset:
-### Film Dataset
+## 1. Execute 5 queries on the Films Dataset:
+## Films Dataset
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/00.PNG)
-### Query 1: 
-### Query 2:
-### Query 3:
-### Query 4:
-### Query 5:
+## Query 1: Using OR operator
+### To print movie name, director and release date where genre is bollywood or thriller from top 750 records and print in ascending order of movie name.<br>
+### Screen Shot - 1
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/111.PNG)
+### Screen Shot - 2
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/112.PNG)
+## Query 2: Range queries
+### To select the movie name, director and release date which got released before 2006-11-30.
+### Screen Shot - 1
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/121.PNG)
+### Screen Shot - 2
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/122.PNG)
+## Query 3: Boost queries
+### To select the movie name, director and release date from top 650 records where series contains "Lee".
+### Screen Shot - 1
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/131.PNG)
+### Screen Shot - 2
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/132.PNG)
+## Query 4: Fuzzy search
+### To do fuzzy search on the word "khjgjvh".<br>
+### Screen Shot - 1
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/141.PNG)<br>
+### To do fuzzy search on the word "Earnhradt".<br>
+### Screen Shot - 2
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/142.PNG)<br>
+### Screen Shot - 3
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/143.PNG)
+## Query 5: Proximity search
+### A proximity search looks for documents where two or more separately matching term occurrences are within a specified distance<br>
+### To do proximity search on the words "Crimson" and "Apocalypse" with 1 as distance.<br>
+### Screen Shot - 1
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/151.PNG)<br>
+### To do proximity search on the words "Crimson" and "Apocalypse" with 10 as distance.<br>
+### Screen Shot - 2
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/152.PNG)<br>
+### Screen Shot - 3
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/153.PNG)<br>
 ## 2. Execute 5 queries on the Books Dataset:
 ## Books Dataset
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/01.PNG)
