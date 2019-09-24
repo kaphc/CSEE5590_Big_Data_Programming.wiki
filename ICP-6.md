@@ -18,7 +18,7 @@ Dataset Used: [books.csv](https://github.com/apache/lucene-solr/blob/master/solr
 ### Film Dataset
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/01.PNG)
 ### Query 1: Using AND operator
-To print book name, author name, genre, and price of fantasy books written by George R. R. Martin from the first 5 records and print it in ascending order.
+To print book name, author name, genre, and price of fantasy books written by George R. R. Martin from the first 5 records and print it in ascending order.<br>
 ### Screen Shot - 1
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/211.PNG)
 ### Screen Shot - 2
@@ -36,25 +36,25 @@ To select books from top 10 records where series contains "Chronicles".
 ### Screen Shot - 2
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/232.PNG)
 ### Query 4: Fuzzy search
-To do fuzzy search on the word "hdsin".
+To do fuzzy search on the word "hdsin".<br>
 ### Screen Shot - 1
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/240.PNG)
-To do fuzzy search on the word "Georeg".
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/240.PNG)<br>
+To do fuzzy search on the word "Georeg".<br>
 ### Screen Shot - 2
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/241.PNG)
-To do fuzzy search on the word "George".
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/241.PNG)<br>
+To do fuzzy search on the word "George".<br>
 ### Screen Shot - 3
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/242.PNG)
 ### Query 5: Proximity search
-A proximity search looks for documents where two or more separately matching term occurrences are within a specified distance
-To do proximity search on the words "Nine" and "Amber" with 1 as distance.
+A proximity search looks for documents where two or more separately matching term occurrences are within a specified distance<br>
+To do proximity search on the words "Nine" and "Amber" with 1 as distance.<br>
 ### Screen Shot - 1
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/250.PNG)
-To do proximity search on the words "Nine" and "Amber" with 2 as distance.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/250.PNG)<br>
+To do proximity search on the words "Nine" and "Amber" with 2 as distance.<br>
 ### Screen Shot - 2
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/251.PNG)
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/251.PNG)<br>
 ### Screen Shot - 3
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/252.PNG)
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/252.PNG)<br>
 ## 3. References:
 1. [http://www.lucenetutorial.com/lucene-vs-solr.html](http://www.lucenetutorial.com/lucene-vs-solr.html)<br>
 2. [https://lucene.apache.org/solr/](https://lucene.apache.org/solr/)<br>
