@@ -15,7 +15,7 @@ Dataset Used: [books.csv](https://github.com/apache/lucene-solr/blob/master/solr
 ### Query 4:
 ### Query 5:
 ## 2. Execute 5 queries on the Books Dataset:
-### Film Dataset
+### Books Dataset
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/01.PNG)
 ### Query 1: Using AND operator
 To print book name, author name, genre, and price of fantasy books written by George R. R. Martin from the first 5 records and print it in ascending order.<br>
