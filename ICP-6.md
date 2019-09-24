@@ -46,8 +46,15 @@ To do fuzzy search on the word "George".
 ### Screen Shot - 3
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/242.PNG)
 ### Query 5: Proximity search
+A proximity search looks for documents where two or more separately matching term occurrences are within a specified distance
+To do proximity search on the words "Nine" and "Amber" with 1 as distance.
 ### Screen Shot - 1
-### Screen Shot - 1
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/250.PNG)
+To do proximity search on the words "Nine" and "Amber" with 2 as distance.
+### Screen Shot - 2
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/251.PNG)
+### Screen Shot - 3
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/252.PNG)
 ## 3. References:
 1. [http://www.lucenetutorial.com/lucene-vs-solr.html](http://www.lucenetutorial.com/lucene-vs-solr.html)<br>
 2. [https://lucene.apache.org/solr/](https://lucene.apache.org/solr/)<br>
