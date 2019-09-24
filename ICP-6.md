@@ -5,9 +5,9 @@
 |  [**Query-1**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-6#query-1-using-or-operator)  |  [**Query-2**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-6#query-2-range-queries)  |  [**Query-3**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-6#query-3-boost-queries)  |  [**Query-4**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-6#query-4-fuzzy-search)  |  [**Query-5**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-6#query-5-proximity-search)  |
 ### 2. Books Dataset:
 Dataset Used: [books.csv](https://github.com/apache/lucene-solr/blob/master/solr/example/exampledocs/books.csv)<br>
-**ICP question: [Execute any 5 queries on the given dataset](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-6#2-execute-5-queries-on-the-books-dataset)**<br>
+**ICP question: [Execute any 5 queries on the given dataset](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-6#2-execute-5-queries-on-the-books-dataset)**<br><br>
 |  [**Query-1**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-6#query-1-using-and-operator)  |  [**Query-2**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-6#query-2-range-queries-1)  |  [**Query-3**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-6#query-3-boost-queries-1)  |  [**Query-4**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-6#query-4-fuzzy-search-1)  |  [**Query-5**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-6#query-5-proximity-search-1)  |
-#### 3. [References](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-6#3-references)
+### 3. [References](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-6#3-references)
 ## 1. Execute 5 queries on the Films Dataset:
 ## Films Dataset
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/00.PNG)
