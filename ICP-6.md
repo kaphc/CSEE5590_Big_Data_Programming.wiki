@@ -7,8 +7,47 @@ Dataset Used: [books.csv](https://github.com/apache/lucene-solr/blob/master/solr
 **ICP question: [Execute any 5 queries on the given dataset](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-6#2-execute-5-queries-on-the-books-dataset)**
 #### 3. [References](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-6#3-references)
 ## 1. Execute 5 queries on the Film Dataset:
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/14.PNG)
+### Film Dataset
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/00.PNG)
+### Query 1: 
+### Query 2:
+### Query 3:
+### Query 4:
+### Query 5:
 ## 2. Execute 5 queries on the Books Dataset:
+### Film Dataset
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/01.PNG)
+### Query 1: Using AND operator
+To print book name, author name, genre, and price of fantasy books written by George R. R. Martin from the first 5 records and print it in ascending order.
+### Screen Shot - 1
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/211.PNG)
+### Screen Shot - 2
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/212.PNG)
+### Query 2: Range queries
+To select the book name, price, and author where its price is between 5$ and 7$.
+### Screen Shot - 1
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/221.PNG)
+### Screen Shot - 2
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/222.PNG)
+### Query 3: Boost queries
+To select books from top 10 records where series contains "Chronicles".
+### Screen Shot - 1
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/231.PNG)
+### Screen Shot - 2
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/232.PNG)
+### Query 4: Fuzzy search
+To do fuzzy search on the word "hdsin".
+### Screen Shot - 1
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/240.PNG)
+To do fuzzy search on the word "Georeg".
+### Screen Shot - 2
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/241.PNG)
+To do fuzzy search on the word "George".
+### Screen Shot - 3
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-6/Documentation/242.PNG)
+### Query 5: Proximity search
+### Screen Shot - 1
+### Screen Shot - 1
 ## 3. References:
 1. [http://www.lucenetutorial.com/lucene-vs-solr.html](http://www.lucenetutorial.com/lucene-vs-solr.html)<br>
 2. [https://lucene.apache.org/solr/](https://lucene.apache.org/solr/)<br>
