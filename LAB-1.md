@@ -70,7 +70,7 @@ a. Create a new Solr Collection.<br>
 b. Make 10 queries.<br>
 c. Record execution time for the queries.<br>
 ### Datasets
-For Question-1: [Facebook Dataset - 1](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/facebook_mutual_friends_dataset_1.txt), [Facebook Dataset - 2]<br>(https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/facebook_mutual_friends_2.txt)
+For Question-1: [Facebook Dataset - 1](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/facebook_mutual_friends_dataset_1.txt), [Facebook Dataset - 2](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/facebook_mutual_friends_2.txt)<br>
 For Question-2: [Youtube Dataset](https://umkc.app.box.com/s/69u5uxkf8v703cqco7tik453izhfg2gu)<br>
 For Question-3: [Zomato Dataset](https://www.kaggle.com/shrutimehta/zomato-restaurants-data)<br>
 ### Parameters
