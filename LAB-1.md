@@ -1,5 +1,5 @@
 ### Introduction
-### Table of Contents
+### Table of Contents:
 1. Objectives
 2. Approaches/Methods
 3. Workflow
@@ -7,7 +7,7 @@
 5. Parameters
 6. Evaluation and Discussion
 7. Conclusion
-### Objectives
+### Objectives:
 ### Question-1: Use Case: Hadoop Map-Reduce Algorithm: <br>
 **Finding  Facebook  common  friends:** Facebook  has an archive  of  friends  (Consider that if "A" is a friend of "B", that means "B" is a friend of "A"). Assume disk space is not a constraint because they execute potentially thousands of requests everyday.  They want  to  do the calculations beforehand so that the processing time for the future requests will be significantly decreased.  One  of the most common  processing demand  is  the feature that shows number of mutual friends.  When  you  look at  somebody's profile, you see the list for the mutual friends. We will be using the Map-Reduce algorithm so that we will have the data for mutual friends at the beginning of each day and have the results ready. Afterwards, it's just a rapid search.
 
@@ -25,7 +25,7 @@ a. Create a new Solr Collection.<br>
 b. Perform 10 queries on the created collection.<br>
 c. Record the execution time for the created 10 queries.<br>
 
-### Approaches/Methods
+### Approaches/Methods:
 
 ### Question 1 & 2:<br>
 
@@ -69,10 +69,17 @@ c. Create 10 queries<br>
 a. Create a new Solr Collection.<br>
 b. Make 10 queries.<br>
 c. Record execution time for the queries.<br>
-### Datasets
+### Datasets:
 For Question-1: [Facebook Dataset - 1](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/facebook_mutual_friends_dataset_1.txt), [Facebook Dataset - 2](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/facebook_mutual_friends_2.txt)<br>
 For Question-2: [Youtube Dataset](https://umkc.app.box.com/s/69u5uxkf8v703cqco7tik453izhfg2gu)<br>
 For Question-3: [Zomato Dataset](https://www.kaggle.com/shrutimehta/zomato-restaurants-data)<br>
-### Parameters
-### Evaluation and Discussion
+### Code Screenshots:
+### Question-1:
+#### Mapper
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-01-mapper.PNG)
+#### Reducer
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-02-reducer.PNG)
+#### Main Class
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-01-main-class.PNG)
+### Results/Output Screenshots:
 ### Conclusion
