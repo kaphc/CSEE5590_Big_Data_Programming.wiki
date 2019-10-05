@@ -27,7 +27,7 @@ c. Record the execution time for the created 10 queries.<br>
 
 ### Approaches/Methods
 
-#### Question 1 & 2:<br>
+### Question 1 & 2:<br>
 
 Map-Reduce algorithm is very advantageous when it comes to process extensive numbers of lines of data. It splits input task into littler and reasonable sub-assignments to manage them in parallel. Map-Reduce algorithm basically sends the processing node to where the data stands.<br>
 
@@ -59,6 +59,16 @@ After finishing the reducer part the cluster collects the data and send the data
 
 **OUTPUT:** Result as <Key, Value><br>
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-08-mapreduce-algorithm.png)
+
+### Question 3:<br>
+1. Hive Usecase<br>
+a. Create a new table in hive.<br>
+b. Use built-in hive functions.<br>
+c. Create 10 queries<br>
+2. Solr Usecase<br>
+a. Create a new Solr Collection.<br>
+b. Make 10 queries.<br>
+c. Record execution time for the queries.<br>
 ### Workflow
 ### Datasets
 ### Parameters
