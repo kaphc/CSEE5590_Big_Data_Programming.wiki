@@ -27,19 +27,36 @@ c. Record the execution time for the created 10 queries.<br>
 
 ### Approaches/Methods
 
-Question 1 & 2:
+Question 1 & 2:<br>
 
-Map-Reduce algorithm is very advantageous when it comes to process extensive numbers of lines of data. It splits input task into littler and reasonable sub-assignments to manage them in parallel. Map-Reduce algorithm basically sends the processing node to where the data stands.
+Map-Reduce algorithm is very advantageous when it comes to process extensive numbers of lines of data. It splits input task into littler and reasonable sub-assignments to manage them in parallel. Map-Reduce algorithm basically sends the processing node to where the data stands.<br>
 
-**Map-Reduce Process Consists of 3 Stages:**
+**Map-Reduce Process Consists of 3 Stages:**<br>
 
-1) Map Stage
+1) Map Stage<br>
+Map Function is the initial phase in MapReduce Algorithm. 
+At Map stage will take a shot at key and value sets as ianput. <br>
+A list of data is given to mapper class called mapper
+Splitting - Takes input dataset and divide the input dataset into small groups.<br>
+Mapping - Takes the splitted dataset and perform required computation or action on each of them. <br>
 
-2) Sort & Shuffle Stage
+OUTPUT: set of key and value pairs as <Key, Value>.<br>
 
-3) Reduce Stage
+2) Sort & Shuffle Stage<br>
+Shuffle and Sort is the second phase in MapReduce Algorithm. <br>
+This Shuffle and Sort is also called as “Combine Function”<br>
+The output from the mapper class is taken as input and sort and shuffle them. <br>
+Merging - Find and merge all key and value pairs which all have same key.<br>
+Sorting - Sort all of the key and value pairs by keys.<br>
 
+OUTPUT: group of key and value pairs as <Key, List<Value>><br>
 
+3) Reduce Stage<br>
+Reducer is the final stage in MapReduce Algorithm.<br>
+Takes list of sorted pairs of <Key, List<Value>><br>
+After finishing the reducer part the cluster collects the data and send the data back to hadoop server.<br>
+
+OUTPUT: Result as <Key, Value><br>
 
 ### Workflow
 ### Datasets
