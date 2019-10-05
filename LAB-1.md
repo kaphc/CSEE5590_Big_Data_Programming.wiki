@@ -80,6 +80,7 @@ For Question-3: [Zomato Dataset](https://www.kaggle.com/shrutimehta/zomato-resta
 #### Reducer
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-02-reducer.PNG)
 #### Main Class
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-01-main-class.PNG)
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-03-main-class.PNG)
 ### Results/Output Screenshots:
+### Question-1:
 ### Conclusion
