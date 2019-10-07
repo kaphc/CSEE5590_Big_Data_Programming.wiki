@@ -136,8 +136,28 @@ After finishing the reducer part the cluster collects the data and send the data
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-o2.PNG)<br>
 
 * ### Question-2:
+#### Part-1
 #### Command: Hadoop jar top5.jar youtubedata.txt output1<br>
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q2-o1.PNG)<br>
 #### Command: Hadoop fs -cat /output1/part-r-00000|sort -n -k2 -r|head -n<br> 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q2-o2.PNG)<br>
+
+#### Part-2
+#### Command: Hadoop jar top10.jar youtubedata.txt output2<br>
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q2-o1.PNG)<br>
+#### Command: Hadoop fs -cat output2/part-r-00000 |sort -n -k2 -r|head -n10<br> 
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q2-o2.PNG)<br>
+
+#### Explaination
+**Hadoop fs -cat /output1/part-r-00000 **
+	* fs: specify an operation related to Hadoop
+	* -cat: use to view the content
+	* /output1/part-r-00000 : directory to the output file stored
+**sort -n -k2 -r|head -n **
+	* sort: sort the data
+	* -n: sort by numerically
+	* -k2: second column
+	* -r : recursive operation 
+	* head -n5 : take the first 5 values after sorting.
+
 ### Conclusion
