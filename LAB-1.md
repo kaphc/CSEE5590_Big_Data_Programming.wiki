@@ -1,4 +1,15 @@
-### Introduction
+### Contributors
+#### Member 1
+* Name     : Kavin Kumar Arumugam
+* Class Id : 1
+#### Member 2
+* Name     : Alper Erel
+* Class Id : 8
+#### Member 3
+* Name     : Jayden Tran 
+* Class Id : 27
+
+
 ### Table of Contents:
 1. Objectives
 2. Approaches/Methods
@@ -7,15 +18,18 @@
 5. Parameters
 6. Evaluation and Discussion
 7. Conclusion
+
+
 ### Objectives:
-### Question-1: Use Case: Hadoop Map-Reduce Algorithm: <br>
+
+* ### Question-1: Use Case: Hadoop Map-Reduce Algorithm: <br>
 **Finding  Facebook  common  friends:** Facebook  has an archive  of  friends  (Consider that if "A" is a friend of "B", that means "B" is a friend of "A"). Assume disk space is not a constraint because they execute potentially thousands of requests everyday.  They want  to  do the calculations beforehand so that the processing time for the future requests will be significantly decreased.  One  of the most common  processing demand  is  the feature that shows number of mutual friends.  When  you  look at  somebody's profile, you see the list for the mutual friends. We will be using the Map-Reduce algorithm so that we will have the data for mutual friends at the beginning of each day and have the results ready. Afterwards, it's just a rapid search.
 
-### Question-2: Use Case: Use Map-Reduce algorithm to analyze You Tube data set given.<br>
+* ### Question-2: Use Case: Use Map-Reduce algorithm to analyze You Tube data set given.<br>
 **Task 1:** Determine the top 5 categories that has the maximum number of videos.<br>
 **Task 2:** Determine the top 10 high-rated videos on You tube.<br>
 
-### Question-3: Use Case: Hive and Solr<br>
+* ### Question-3: Use Case: Hive and Solr<br>
 **1. Hive Usecase**<br>
 a. Create a new Hive Table and also include Complex Data Types.<br>
 b. Use built-in functions from Hive.<br>
@@ -25,15 +39,15 @@ a. Create a new Solr Collection.<br>
 b. Perform 10 queries on the created collection.<br>
 c. Record the execution time for the created 10 queries.<br>
 
+
 ### Approaches/Methods:
 
-### Question 1 & 2:<br>
-
+* ### Question 1 & 2:<br>
 Map-Reduce algorithm is very advantageous when it comes to process extensive numbers of lines of data. It splits input task into littler and reasonable sub-assignments to manage them in parallel. Map-Reduce algorithm basically sends the processing node to where the data stands.<br>
 
 **Map-Reduce Process Consists of 3 Stages:**<br>
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-04-mapreduce-algorithm.png)
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-05-mapreduce-algorithm.png)
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-04-mapreduce-algorithm.png)<br>
+
 **1) Map Stage**<br>
 Map Function is the initial phase in MapReduce Algorithm. 
 At Map stage will take a shot at key and value sets as ianput. <br>
@@ -42,7 +56,9 @@ A list of data is given to mapper class called mapper
 **Mapping** - Takes the splitted dataset and perform required computation or action on each of them. <br>
 
 **OUTPUT:** set of key and value pairs as <Key, Value>.<br>
+
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-06-mapreduce-algorithm)
+
 **2) Sort & Shuffle Stage**<br>
 Shuffle and Sort is the second phase in MapReduce Algorithm. <br>
 This Shuffle and Sort is also called as “Combine Function”<br>
@@ -51,36 +67,51 @@ The output from the mapper class is taken as input and sort and shuffle them. <b
 **Sorting** - Sort all of the key and value pairs by keys.<br>
 
 **OUTPUT:** group of key and value pairs as <Key, List<Value>><br>
+
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-07-mapreduce-algorithm.png)
+
 **3) Reduce Stage**<br>
 Reducer is the final stage in MapReduce Algorithm.<br>
 Takes list of sorted pairs of <Key, List<Value>><br>
 After finishing the reducer part the cluster collects the data and send the data back to hadoop server.<br>
 
 **OUTPUT:** Result as <Key, Value><br>
+
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-08-mapreduce-algorithm.png)
 
-### Question 3:<br>
+* ### Question 3:<br>
+
 1. Hive Usecase<br>
-a. Create a new table in hive.<br>
-b. Use built-in hive functions.<br>
-c. Create 10 queries<br>
+* Create a new table in hive.<br>
+* Use built-in hive functions.<br>
+* Create 10 queries<br>
 2. Solr Usecase<br>
-a. Create a new Solr Collection.<br>
-b. Make 10 queries.<br>
-c. Record execution time for the queries.<br>
+* Create a new Solr Collection.<br>
+* Make 10 queries.<br>
+* Record execution time for the queries.<br>
+
+
 ### Datasets:
-For Question-1: [Facebook Dataset - 1](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/facebook_mutual_friends_dataset_1.txt), [Facebook Dataset - 2](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/facebook_mutual_friends_2.txt)<br>
-For Question-2: [Youtube Dataset](https://umkc.app.box.com/s/69u5uxkf8v703cqco7tik453izhfg2gu)<br>
-For Question-3: [Zomato Dataset](https://www.kaggle.com/shrutimehta/zomato-restaurants-data)<br>
+* For Question-1: [Facebook Dataset - 1](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/facebook_mutual_friends_dataset_1.txt), [Facebook Dataset - 2](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/facebook_mutual_friends_2.txt)<br>
+* For Question-2: [Youtube Dataset](https://umkc.app.box.com/s/69u5uxkf8v703cqco7tik453izhfg2gu)<br>
+* For Question-3: [Zomato Dataset](https://www.kaggle.com/shrutimehta/zomato-restaurants-data)<br>
+
+
 ### Code Screenshots:
-### Question-1:
-#### Mapper
+* ### Question-1:
+#### Map Reduce Diagram:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-1.png)
+#### 1. Mapper (To see the code -> [click here]())
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-01-mapper.PNG)
-#### Reducer
+#### 2. Reducer (To see the code -> [click here]())
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-02-reducer.PNG)
-#### Main Class
+#### 3. Main Class (To see the code -> [click here]())
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-03-main-class.PNG)
+* ### Question-2:
+* ### Question-3:
 ### Results/Output Screenshots:
-### Question-1:
+* ### Question-1:
+### Running from Eclipse by setting arguments
+(https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-o1.PNG)
+(https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-o2.PNG)
 ### Conclusion
