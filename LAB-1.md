@@ -127,14 +127,7 @@ After finishing the reducer part the cluster collects the data and send the data
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q2-6.PNG)
 
 * ### Question-3:
-#### Command:
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/1.PNG)
-#### Command:
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/2.PNG)
-#### Command:
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/3.PNG)
-#### Command:
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/1.PNG)
+
 
 ## Results/Output Screenshots:
 
@@ -154,6 +147,38 @@ After finishing the reducer part the cluster collects the data and send the data
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q2-o1.PNG)<br>
 #### Command: Hadoop fs -cat output2/part-r-00000 |sort -n -k2 -r|head -n10<br> 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q2-o2.PNG)<br>
+
+* ### Question-3:
+#### Query-1: Find number of restaurants in each city.
+#### Command: 
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/5.PNG)
+#### Query-2: Print restaurant names from chennai.
+#### Command:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/6.PNG)
+#### Query-3: Concat restaurant name with address, latitude, and longitude.
+#### Command: 
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/1.PNG)
+#### Query-4: To print 
+#### Command:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/1.PNG)
+#### Query-1: 
+#### Command:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/1.PNG)
+#### Query-1: 
+#### Command:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/1.PNG)
+#### Query-1: 
+#### Command:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/1.PNG)
+#### Query-1: 
+#### Command:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/1.PNG)
+#### Query-1: 
+#### Command:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/1.PNG)
+#### Query-1: 
+#### Command:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/1.PNG)
 
 #### Explaination
 #### **Hadoop fs -cat /output1/part-r-00000 **
