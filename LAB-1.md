@@ -92,9 +92,10 @@ After finishing the reducer part the cluster collects the data and send the data
 
 
 ### Datasets:
-* For Question-1: [Facebook Dataset - 1](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/facebook_mutual_friends_dataset_1.txt), [Facebook Dataset - 2](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/facebook_mutual_friends_2.txt)<br>
-* For Question-2: [Youtube Dataset](https://umkc.app.box.com/s/69u5uxkf8v703cqco7tik453izhfg2gu)<br>
-* For Question-3: [Zomato Dataset](https://www.kaggle.com/shrutimehta/zomato-restaurants-data)<br>
+* For Question-1: [Facebook Dataset-1](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/data/question-1/datafacebook_mutual_friends_dataset_1.txt), [Facebook Dataset - 2](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/data/question-1/facebook_mutual_friends_2.txt)<br>
+* For Question-2: [Youtube Dataset-before pre-processing](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/data/question-2/youtubedata.csv),
+[Youtube Dataset-after pre-processing](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/data/question-2/youtubedata.txt)<br><br>
+* For Question-3: [Zomato Dataset](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/data/question-3/zomato.csv)<br>
 
 
 ### Code Screenshots:
@@ -113,6 +114,5 @@ After finishing the reducer part the cluster collects the data and send the data
 * ### Question-1:
 ### Running from Eclipse by setting arguments
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-o1.PNG)<br>
-![]
-(https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-o2.PNG)<br>
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-o2.PNG)<br>
 ### Conclusion
