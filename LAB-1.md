@@ -120,11 +120,11 @@ After finishing the reducer part the cluster collects the data and send the data
 
 #### Part-2
 #### 1. Mapper (To see the code -> [click here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/code/question-2/videoRating.java))
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-01-mapper.PNG)
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q2-4.PNG)
 #### 2. Reducer (To see the code -> [click here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/code/question-2/videoRating.java))
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-02-reducer.PNG)
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q2-5.PNG)
 #### 3. Main Class (To see the code -> [click here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/code/question-2/videoRating.java))
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-03-main-class.PNG)
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q2-6.PNG)
 
 * ### Question-3:
 
