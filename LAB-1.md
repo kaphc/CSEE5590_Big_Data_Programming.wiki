@@ -127,16 +127,16 @@ After finishing the reducer part the cluster collects the data and send the data
 
 * ### Question-3:
 #### Start Hive and Create a new table called Zomato.
-#### Command: 
+#### Command: create table Zomato (restaurant_id INT, restaurant_name STRING, restaurant_location STRUCT<country_code:SMALLINT, city:STRING, address:STRING, locality:STRING, locality_verbose: STRING, longitude: FLOAT, latitude: FLOAT>, cuisines array<STRING>, average_cost INT, currency STRING, table_booking BOOLEAN, online_delivery BOOLEAN, delivery_now BOOLEAN, order_me BOOLEAN, price_range TINYINT, aggregate_rating FLOAT, rating_color STRING, rating_text STRING) row format delimited fields terminated by ',' collection items terminated by '$' stored as textfile;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/1.PNG)<br>
 #### Load the csv file into the created table.
-#### Command: 
+#### Command: load data local inpath '/home/cloudera/Downloads/zomato.csv' into table zomato;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/2.PNG)<br>
 #### To verify the data insertion.
-#### Command: 
+#### Command: select * from zomato limit 3;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/3.PNG)<br>
 #### To describe the created table.
-#### Command: 
+#### Command: select restaurant_location.city, count(*) from zomato group by restaurant_location.city;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/4.PNG)<br>
 
 
@@ -174,34 +174,36 @@ After finishing the reducer part the cluster collects the data and send the data
 * ### Question-3:
 ### Part-1
 #### Query-1: Find number of restaurants in each city.
-#### Command: create table Zomato (restaurant_id INT, restaurant_name STRING, restaurant_location STRUCT<country_code:SMALLINT, city:STRING, address:STRING, locality:STRING, locality_verbose: STRING, longitude: FLOAT, latitude: FLOAT>, cuisines array<STRING>, average_cost INT, currency STRING, table_booking BOOLEAN, online_delivery BOOLEAN, delivery_now BOOLEAN, order_me BOOLEAN, price_range TINYINT, aggregate_rating FLOAT, rating_color STRING, rating_text STRING) row format delimited fields terminated by ',' collection items terminated by '$' stored as textfile;
+#### Command: select restaurant_location.city, count(*) from zomato group by restaurant_location.city;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/5.PNG)
 #### Query-2: Print restaurant names from chennai.
-#### Command:
+#### Command: select restaurant_name, restaurant_location.city from zomato where upper(restaurant_location.city) like "%CHENNAI%";
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/6.PNG)
 #### Query-3: Concat restaurant name with address, latitude, and longitude.
-#### Command: 
+#### Command: select concat(restaurant_name,"   -    ", restaurant_location.city,":",restaurant_location.address,":",restaurant_location.longitude,":",restaurant_ ocation.latitude) from zomato limit 10;
+
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/7.PNG)
 #### Query-4: To print size of cuisines with number of restaurants with that cuisines.
-#### Command:
+#### Command: select size(cuisines), count(*) from zomato group by size(cuisines);
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/8.PNG)
 #### Query-5: Creating a new views in a database can hide personal information and users who have access to the view will not be able to view other hidden messages.
-#### Command:
+#### Command: create view if not exists zomato_filtered as select restaurant_id, restaurant_name, price_range, currency, table_booking from zomato;
+#### select * from zomato_filtered limit 10;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/9.PNG)
 #### Query-6: Categorize the restaurants by their rating as "Good", "Average", "Bad", and "Very Bad".
-#### Command:
+#### Command: select restaurant_name, case when aggregate_rating > 4 then 'Good' when aggregate_rating > 3 then 'Average' when aggregate_rating > 2 then 'Bad' when aggregate_rating > 0 then 'Very Bad' else 'N/A' end as rating from zomato limit 20;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/10.PNG)
 #### Query-7: To print restaurants with highest prices and bad rating.
-#### Command:
+#### Command: select restaurant_id, restaurant_name, price_range, rating_text from zomato where price_range >= '4' and rating_text = 'Poor';
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/11.PNG)
 #### Query-8: To count number of restaurants using dollars as their currency.
-#### Command:
+#### Command: select count(restaurant_id) from zomato where currency like "%$%";
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/12.PNG)
 #### Query-9: To find restaurants with two or more locations.
-#### Command:
+#### Command: select restaurant_name, count from (select count(restaurant_id) as count, restaurant_name from zomato group by restaurant_name) as filtered_table  where count>1 limit 20;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/13.PNG)
 #### Query-10: To print restaurant with best customer satisfaction.
-#### Command:
+#### Command: select restaurant_id, restaurant_name, price_range, rating_text from zomato where table_booking = True and online_delivery = True and delivery_now = True and rating_text = 'Excellent';
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/14.PNG)
 
 ### Part-2
