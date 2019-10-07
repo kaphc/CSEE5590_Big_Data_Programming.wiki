@@ -11,13 +11,12 @@
 
 
 ## Table of Contents:
-1. Objectives
-2. Approaches/Methods
-3. Workflow
-4. Datasets
-5. Parameters
-6. Evaluation and Discussion
-7. Conclusion
+[1. Objectives](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-1#objectives)
+[2. Approaches/Methods](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-1#approachesmethods)
+[3. Datasets](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-1#datasets)
+[4. Code Screenshots](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-1#code-screenshots)
+[5. Results/Output Screenshots](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-1#resultsoutput-screenshots)
+[6. Conclusion](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-1#conclusion)
 
 
 ## Objectives:
