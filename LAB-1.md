@@ -1,4 +1,4 @@
-### Contributors
+## Contributors
 #### Member 1
 * Name     : Kavin Kumar Arumugam
 * Class Id : 1
@@ -10,7 +10,7 @@
 * Class Id : 27
 
 
-### Table of Contents:
+## Table of Contents:
 1. Objectives
 2. Approaches/Methods
 3. Workflow
@@ -20,7 +20,7 @@
 7. Conclusion
 
 
-### Objectives:
+## Objectives:
 
 * ### Question-1: Use Case: Hadoop Map-Reduce Algorithm: <br>
 **Finding  Facebook  common  friends:** Facebook  has an archive  of  friends  (Consider that if "A" is a friend of "B", that means "B" is a friend of "A"). Assume disk space is not a constraint because they execute potentially thousands of requests everyday.  They want  to  do the calculations beforehand so that the processing time for the future requests will be significantly decreased.  One  of the most common  processing demand  is  the feature that shows number of mutual friends.  When  you  look at  somebody's profile, you see the list for the mutual friends. We will be using the Map-Reduce algorithm so that we will have the data for mutual friends at the beginning of each day and have the results ready. Afterwards, it's just a rapid search.
@@ -40,7 +40,7 @@ b. Perform 10 queries on the created collection.<br>
 c. Record the execution time for the created 10 queries.<br>
 
 
-### Approaches/Methods:
+## Approaches/Methods:
 
 * ### Question 1 & 2:<br>
 Map-Reduce algorithm is very advantageous when it comes to process extensive numbers of lines of data. It splits input task into littler and reasonable sub-assignments to manage them in parallel. Map-Reduce algorithm basically sends the processing node to where the data stands.<br>
@@ -91,14 +91,14 @@ After finishing the reducer part the cluster collects the data and send the data
 * Record execution time for the queries.<br>
 
 
-### Datasets:
+## Datasets:
 * For Question-1: [Facebook Dataset-1](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/data/question-1/datafacebook_mutual_friends_dataset_1.txt), [Facebook Dataset - 2](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/data/question-1/facebook_mutual_friends_2.txt)<br>
 * For Question-2: [Youtube Dataset-before pre-processing](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/data/question-2/youtubedata.csv),
 [Youtube Dataset-after pre-processing](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/data/question-2/youtubedata.txt)<br>
 * For Question-3: [Zomato Dataset](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/data/question-3/zomato.csv)<br>
 
 
-### Code Screenshots:
+## Code Screenshots:
 * ### Question-1:
 #### Map Reduce Diagram:
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-1.png)
@@ -129,7 +129,7 @@ After finishing the reducer part the cluster collects the data and send the data
 * ### Question-3:
 
 
-### Results/Output Screenshots:
+## Results/Output Screenshots:
 
 * ### Question-1:
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-o1.PNG)<br>
@@ -160,4 +160,4 @@ After finishing the reducer part the cluster collects the data and send the data
 * -r : recursive operation 
 * head -n5 : take the first 5 values after sorting.
 
-### Conclusion
+## Conclusion
