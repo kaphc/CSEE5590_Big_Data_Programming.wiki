@@ -126,6 +126,18 @@ After finishing the reducer part the cluster collects the data and send the data
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q2-6.PNG)
 
 * ### Question-3:
+#### Start Hive and Create a new table called Zomato.
+#### Command: 
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/1.PNG)<br>
+#### Load the csv file into the created table.
+#### Command: 
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/2.PNG)<br>
+#### To verify the data insertion.
+#### Command: 
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/3.PNG)<br>
+#### To describe the created table.
+#### Command: 
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/4.PNG)<br>
 
 
 ## Results/Output Screenshots:
@@ -156,28 +168,28 @@ After finishing the reducer part the cluster collects the data and send the data
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/6.PNG)
 #### Query-3: Concat restaurant name with address, latitude, and longitude.
 #### Command: 
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/1.PNG)
-#### Query-4: To print 
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/7.PNG)
+#### Query-4: To print size of cuisines with number of restaurants with that cuisines.
 #### Command:
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/1.PNG)
-#### Query-1: 
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/8.PNG)
+#### Query-5: Creating a new views in a database can hide personal information and users who have access to the view will not be able to view other hidden messages.
 #### Command:
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/1.PNG)
-#### Query-1: 
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/9.PNG)
+#### Query-6: Categorize the restaurants by their rating as "Good", "Average", "Bad", and "Very Bad".
 #### Command:
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/1.PNG)
-#### Query-1: 
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/10.PNG)
+#### Query-7: To print restaurants with highest prices and bad rating.
 #### Command:
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/1.PNG)
-#### Query-1: 
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/11.PNG)
+#### Query-8: To count number of restaurants using dollars as their currency.
 #### Command:
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/1.PNG)
-#### Query-1: 
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/12.PNG)
+#### Query-9: To find restaurants with two or more locations.
 #### Command:
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/1.PNG)
-#### Query-1: 
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/13.PNG)
+#### Query-10: To print restaurant with best customer satisfaction.
 #### Command:
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/1.PNG)
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/14.PNG)
 
 #### Explaination
 #### **Hadoop fs -cat /output1/part-r-00000 **
