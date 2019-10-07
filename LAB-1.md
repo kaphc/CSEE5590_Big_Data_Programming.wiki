@@ -11,12 +11,12 @@
 
 
 ## Table of Contents:
-[1. Objectives](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-1#objectives)
-[2. Approaches/Methods](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-1#approachesmethods)
-[3. Datasets](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-1#datasets)
-[4. Code Screenshots](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-1#code-screenshots)
-[5. Results/Output Screenshots](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-1#resultsoutput-screenshots)
-[6. Conclusion](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-1#conclusion)
+[1. Objectives](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-1#objectives)<br>
+[2. Approaches/Methods](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-1#approachesmethods)<br>
+[3. Datasets](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-1#datasets)<br>
+[4. Code Screenshots](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-1#code-screenshots)<br>
+[5. Results/Output Screenshots](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-1#resultsoutput-screenshots)<br>
+[6. Conclusion](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-1#conclusion)<br>
 
 
 ## Objectives:
