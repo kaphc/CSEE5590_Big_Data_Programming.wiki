@@ -147,21 +147,34 @@ After finishing the reducer part the cluster collects the data and send the data
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-o2.PNG)<br>
 
 * ### Question-2:
-#### Part-1
+### Part-1
 #### Command: Hadoop jar top5.jar youtubedata.txt output1<br>
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q2-o1.PNG)<br>
 #### Command: Hadoop fs -cat /output1/part-r-00000|sort -n -k2 -r|head -n<br> 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q2-o2.PNG)<br>
 
-#### Part-2
+### Part-2
 #### Command: Hadoop jar top10.jar youtubedata.txt output2<br>
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q2-o1.PNG)<br>
 #### Command: Hadoop fs -cat output2/part-r-00000 |sort -n -k2 -r|head -n10<br> 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q2-o2.PNG)<br>
 
+#### Explaination
+#### **Hadoop fs -cat /output1/part-r-00000 **
+* fs: specify an operation related to Hadoop
+* -cat: use to view the content
+* /output1/part-r-00000 : directory to the output file stored
+#### **sort -n -k2 -r|head -n **
+* sort: sort the data
+* -n: sort by numerically
+* -k2: second column
+* -r : recursive operation 
+* head -n5 : take the first 5 values after sorting.
+
 * ### Question-3:
+### Part-1
 #### Query-1: Find number of restaurants in each city.
-#### Command: 
+#### Command: create table Zomato (restaurant_id INT, restaurant_name STRING, restaurant_location STRUCT<country_code:SMALLINT, city:STRING, address:STRING, locality:STRING, locality_verbose: STRING, longitude: FLOAT, latitude: FLOAT>, cuisines array<STRING>, average_cost INT, currency STRING, table_booking BOOLEAN, online_delivery BOOLEAN, delivery_now BOOLEAN, order_me BOOLEAN, price_range TINYINT, aggregate_rating FLOAT, rating_color STRING, rating_text STRING) row format delimited fields terminated by ',' collection items terminated by '$' stored as textfile;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/5.PNG)
 #### Query-2: Print restaurant names from chennai.
 #### Command:
@@ -191,16 +204,29 @@ After finishing the reducer part the cluster collects the data and send the data
 #### Command:
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/14.PNG)
 
-#### Explaination
-#### **Hadoop fs -cat /output1/part-r-00000 **
-* fs: specify an operation related to Hadoop
-* -cat: use to view the content
-* /output1/part-r-00000 : directory to the output file stored
-#### **sort -n -k2 -r|head -n **
-* sort: sort the data
-* -n: sort by numerically
-* -k2: second column
-* -r : recursive operation 
-* head -n5 : take the first 5 values after sorting.
+### Part-2
+#### Query-1: Find number of restaurants in each city.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/15.PNG)
+#### Query-2: Print restaurant names from chennai.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/16.PNG)
+#### Query-3: Concat restaurant name with address, latitude, and longitude.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/17.PNG)
+#### Query-4: To print size of cuisines with number of restaurants with that cuisines.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/18.PNG)
+#### Query-5: Creating a new views in a database can hide personal information and users who have access to the view will not be able to view other hidden messages.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/19.PNG)
+#### Query-6: Categorize the restaurants by their rating as "Good", "Average", "Bad", and "Very Bad".
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/20.PNG)
+#### Query-7: To print restaurants with highest prices and bad rating.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/21.PNG)
+#### Query-8: To count number of restaurants using dollars as their currency.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/22.PNG)
+#### Query-9: To find restaurants with two or more locations.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/23.PNG)
+#### Query-10: To print restaurant with best customer satisfaction.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/24.PNG)
+
+
+
 
 ## Conclusion
