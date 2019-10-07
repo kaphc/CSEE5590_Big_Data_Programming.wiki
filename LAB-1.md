@@ -112,6 +112,7 @@ After finishing the reducer part the cluster collects the data and send the data
 ### Results/Output Screenshots:
 * ### Question-1:
 ### Running from Eclipse by setting arguments
-(https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-o1.PNG)
-(https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-o2.PNG)
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-o1.PNG)<br>
+![]
+(https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-o2.PNG)<br>
 ### Conclusion
