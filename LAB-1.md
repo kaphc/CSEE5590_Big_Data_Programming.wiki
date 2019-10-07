@@ -94,7 +94,7 @@ After finishing the reducer part the cluster collects the data and send the data
 ### Datasets:
 * For Question-1: [Facebook Dataset-1](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/data/question-1/datafacebook_mutual_friends_dataset_1.txt), [Facebook Dataset - 2](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/data/question-1/facebook_mutual_friends_2.txt)<br>
 * For Question-2: [Youtube Dataset-before pre-processing](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/data/question-2/youtubedata.csv),
-[Youtube Dataset-after pre-processing](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/data/question-2/youtubedata.txt)<br><br>
+[Youtube Dataset-after pre-processing](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/data/question-2/youtubedata.txt)<br>
 * For Question-3: [Zomato Dataset](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/data/question-3/zomato.csv)<br>
 
 
@@ -102,17 +102,42 @@ After finishing the reducer part the cluster collects the data and send the data
 * ### Question-1:
 #### Map Reduce Diagram:
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-1.png)
-#### 1. Mapper (To see the code -> [click here]())
+#### 1. Mapper (To see the code -> [click here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/code/question-1/FacebookMutualFriends.java))
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-01-mapper.PNG)
-#### 2. Reducer (To see the code -> [click here]())
+#### 2. Reducer (To see the code -> [click here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/code/question-1/FacebookMutualFriends.java))
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-02-reducer.PNG)
-#### 3. Main Class (To see the code -> [click here]())
+#### 3. Main Class (To see the code -> [click here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/code/question-1/FacebookMutualFriends.java))
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-03-main-class.PNG)
+
 * ### Question-2:
+#### Part-1
+#### 1. Mapper (To see the code -> [click here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/code/question-2/top5cata.java))
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-1.PNG)
+#### 2. Reducer (To see the code -> [click here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/code/question-2/top5cata.java))
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-2.PNG)
+#### 3. Main Class (To see the code -> [click here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/code/question-2/top5cata.java))
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-3.PNG)
+
+#### Part-2
+#### 1. Mapper (To see the code -> [click here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/code/question-2/videoRating.java))
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-01-mapper.PNG)
+#### 2. Reducer (To see the code -> [click here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/code/question-2/videoRating.java))
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-02-reducer.PNG)
+#### 3. Main Class (To see the code -> [click here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Source/code/question-2/videoRating.java))
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-03-main-class.PNG)
+
 * ### Question-3:
+
+
 ### Results/Output Screenshots:
+
 * ### Question-1:
-### Running from Eclipse by setting arguments
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-o1.PNG)<br>
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-o2.PNG)<br>
+
+* ### Question-2:
+#### Command: Hadoop jar top5.jar youtubedata.txt output1<br>
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q2-o1.PNG)<br>
+#### Command: Hadoop fs -cat /output1/part-r-00000|sort -n -k2 -r|head -n<br> 
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q2-o2.PNG)<br>
 ### Conclusion
