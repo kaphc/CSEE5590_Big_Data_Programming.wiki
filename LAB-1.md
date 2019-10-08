@@ -230,8 +230,8 @@ After finishing the reducer part the cluster collects the data and send the data
 #### Query-9: To do proximity search on the words "Captain" and "Marvel" with distance as 2. Print in csv format and asc order of name.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/24.PNG)
 #### Query-10: To find number of Males.
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/25.PNG)
-(https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/26.PNG)
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/25.PNG)<br>
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/26.PNG)<br>
 
 
 ## Conclusion
