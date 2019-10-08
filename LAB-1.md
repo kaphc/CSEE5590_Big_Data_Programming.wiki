@@ -126,6 +126,7 @@ After finishing the reducer part the cluster collects the data and send the data
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q2-6.PNG)
 
 * ### Question-3:
+#### Part-1
 #### Start Hive and Create a new table called Zomato.
 #### Command: create table Zomato (restaurant_id INT, restaurant_name STRING, restaurant_location STRUCT<country_code:SMALLINT, city:STRING, address:STRING, locality:STRING, locality_verbose: STRING, longitude: FLOAT, latitude: FLOAT>, cuisines array<STRING>, average_cost INT, currency STRING, table_booking BOOLEAN, online_delivery BOOLEAN, delivery_now BOOLEAN, order_me BOOLEAN, price_range TINYINT, aggregate_rating FLOAT, rating_color STRING, rating_text STRING) row format delimited fields terminated by ',' collection items terminated by '$' stored as textfile;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/1.PNG)<br>
@@ -139,6 +140,9 @@ After finishing the reducer part the cluster collects the data and send the data
 #### Command: select restaurant_location.city, count(*) from zomato group by restaurant_location.city;
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/4.PNG)<br>
 
+#### Part-2
+#### Data Insertion in solr.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/15.PNG)
 
 ## Results/Output Screenshots:
 
@@ -207,28 +211,28 @@ After finishing the reducer part the cluster collects the data and send the data
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/14.PNG)
 
 ### Part-2
-#### Query-1: Find number of restaurants in each city.
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/15.PNG)
-#### Query-2: Print restaurant names from chennai.
+#### Query-1: To print names where color is blue from top 1000 records and print them in asc order of name and in json.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/16.PNG)
-#### Query-3: Concat restaurant name with address, latitude, and longitude.
+#### Query-2: Print name, gender and color from the table and print them as csv, in desc order of name and select from top 100 records.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/17.PNG)
-#### Query-4: To print size of cuisines with number of restaurants with that cuisines.
+#### Query-3: Select name, height and gender as csv from top 10000 records where height is between 200 and 400 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/18.PNG)
-#### Query-5: Creating a new views in a database can hide personal information and users who have access to the view will not be able to view other hidden messages.
+#### Query-4: To print name, color, height and gender as json where height is exactly equal to 180.0.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/19.PNG)
-#### Query-6: Categorize the restaurants by their rating as "Good", "Average", "Bad", and "Very Bad".
+#### Query-5: To do proximity search on words "Captain" and "Marvel" and print name, color from top 500 records.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/20.PNG)
-#### Query-7: To print restaurants with highest prices and bad rating.
+#### Query-6: To print all the records from 0 to 1000 where name is "Captain Marvel" and color is "blue" (using AND operator). Print as csv.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/21.PNG)
-#### Query-8: To count number of restaurants using dollars as their currency.
+#### Query-7: Boost queries: To find publisher as Marvel and alignment is good. Print in asc order of name and in json.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/22.PNG)
-#### Query-9: To find restaurants with two or more locations.
+#### Query-8: To do fuzzy search on the word "Captian" and print in asc of name and in json.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/23.PNG)
-#### Query-10: To print restaurant with best customer satisfaction.
+#### Query-9: To do proximity search on the words "Captain" and "Marvel" with distance as 2. Print in csv format and asc order of name.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/24.PNG)
-
-
+#### Query-10: To find number of Males.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/25.PNG)
+(https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/26.PNG)
 
 
 ## Conclusion
+In this Lab Assignment we were able to revise ICP-1 to ICP-7. This lab assignment made us to understand Hive, Solr and MapReduce concepts.
