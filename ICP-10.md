@@ -12,6 +12,8 @@
 ### Import the dataset and create data frames directly on import.
 * Code:
 ```
+object DataFramePart1 {
+  def main(args: Array[String]) {
     System.setProperty("hadoop.home.dir", "D:\\winutils")
 
     val spark = SparkSession
@@ -20,9 +22,11 @@
       .config("spark.master", "local")
       .getOrCreate()
 
-    val df = spark.read.csv("data/survey.csv")
+    val df = spark.read.option("header", true).csv("data/survey.csv")
 
     df.show()
+  }
+}
 ```
 * Output:
 
