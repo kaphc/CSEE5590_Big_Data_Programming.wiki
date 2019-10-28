@@ -12,13 +12,17 @@
 ### Import the dataset and create data frames directly on import.
 * Code:
 ```
-System.setProperty("hadoop.home.dir", "D:\\winutils")
+    System.setProperty("hadoop.home.dir", "D:\\winutils")
 
-val spark = SparkSession.builder().appName("Spark SQL").config("spark.master", "local").getOrCreate()
+    val spark = SparkSession
+      .builder()
+      .appName("Spark SQL")
+      .config("spark.master", "local")
+      .getOrCreate()
 
-val df = spark.read.csv("data/survey.csv")
+    val df = spark.read.csv("data/survey.csv")
 
-df.show()
+    df.show()
 ```
 * Output:
 
