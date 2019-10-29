@@ -49,10 +49,22 @@ ORDER BY Country
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-10/Documentation/10.PNG)
 * Query:
 ```
-SELECT treatment, count(*) FROM survey GROUP BY treatment
+SELECT treatment, count(*) 
+FROM survey 
+GROUP BY treatment
 ```
 * Output:
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-10/Documentation/11.PNG)
 ## Part-2
 ### Apply the basic queries related to Joins and aggregate functions (at least 2)
+* Code
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-10/Documentation/12.PNG)
+* QUERY
+```
+SELECT us.Age, us.Gender, us.Timestamp
+FROM us JOIN canada
+ON us.Age = canada.Age
+```
+* Output
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-10/Documentation/13.PNG)
 ### Write a query to fetch 13th Row in the dataset.
