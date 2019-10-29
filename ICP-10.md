@@ -7,6 +7,7 @@
 * [Use Groupby Query based on treatment.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-10#use-groupby-query-based-on-treatment)
 ### Part –2:
 * [Apply the basic queries related to Joins and aggregate functions (at least 2)](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-10#apply-the-basic-queries-related-to-joins-and-aggregate-functions-at-least-2)
+* [Write a query to fetch 13th Row in the dataset.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-10#apply-the-basic-queries-related-to-joins-and-aggregate-functions-at-least-2)
 ### Bonus Question:
 * [Bonus Question:](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-10#bonus)
 ## Part-1
