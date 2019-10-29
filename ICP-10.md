@@ -14,12 +14,12 @@
 ### Import the dataset and create data frames directly on import.
 * Code:
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-10/Documentation/1.PNG)
-* Output:
+* Output:<br>
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-10/Documentation/2.PNG)
 ### Save data to file.
 * Code:
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-10/Documentation/3.PNG)
-* Output:
+* Output:<br>
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-10/Documentation/4.PNG)
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-10/Documentation/5.PNG)
 ### Check for Duplicate records in the dataset.
@@ -32,7 +32,7 @@ FROM survey
 GROUP BY Timestamp, Age, Gender, comments 
 HAVING COUNT(*) > 1
 ```
-* Output:
+* Output:<br>
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-10/Documentation/7.PNG)
 ### Apply Union operation on the dataset and order the output by Country Name alphabetically.
 * Code:
@@ -44,7 +44,7 @@ UNION
 SELECT * FROM maleSurvey
 ORDER BY Country
 ```
-* Output:
+* Output:<br>
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-10/Documentation/9.PNG)
 ### Use Groupby Query based on treatment.
 * Code:
@@ -55,7 +55,7 @@ SELECT treatment, count(*)
 FROM survey 
 GROUP BY treatment
 ```
-* Output:
+* Output:<br>
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-10/Documentation/11.PNG)
 ## Part-2
 ### Apply the basic queries related to Joins and aggregate functions (at least 2)
