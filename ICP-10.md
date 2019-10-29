@@ -11,29 +11,48 @@
 ## Part-1
 ### Import the dataset and create data frames directly on import.
 * Code:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-10/Documentation/1.PNG)
+* Output:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-10/Documentation/2.PNG)
+### Save data to file.
+* Code:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-10/Documentation/3.PNG)
+* Output:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-10/Documentation/4.PNG)
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-10/Documentation/5.PNG)
+### Check for Duplicate records in the dataset.
+* Code:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-10/Documentation/6.PNG)
+* SQL Query: 
 ```
-object DataFramePart1 {
-  def main(args: Array[String]) {
-    System.setProperty("hadoop.home.dir", "D:\\winutils")
-
-    val spark = SparkSession
-      .builder()
-      .appName("Spark SQL")
-      .config("spark.master", "local")
-      .getOrCreate()
-
-    val df = spark.read.option("header", true).csv("data/survey.csv")
-
-    df.show()
-  }
-}
+SELECT Age, Gender, comments, COUNT(*) 
+FROM survey 
+GROUP BY Timestamp, Age, Gender, comments 
+HAVING COUNT(*) > 1
 ```
 * Output:
-
-### Save data to file.
-### Check for Duplicate records in the dataset.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-10/Documentation/7.PNG)
 ### Apply Union operation on the dataset and order the output by Country Name alphabetically.
+* Code:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-10/Documentation/8.PNG)
+* SQL Query: 
+```
+SELECT * FROM femaleSurvey
+UNION
+SELECT * FROM maleSurvey
+ORDER BY Country
+```
+* Output:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-10/Documentation/9.PNG)
 ### Use Groupby Query based on treatment.
+* Code:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-10/Documentation/10.PNG)
+* Query:
+```
+SELECT treatment, count(*) FROM survey GROUP BY treatment
+```
+* Output:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-10/Documentation/11.PNG)
 ## Part-2
 ### Apply the basic queries related to Joins and aggregate functions (at least 2)
 ### Write a query to fetch 13th Row in the dataset.
