@@ -1,13 +1,12 @@
 ## Objectives:
 ### Part –1:
-* [Import the dataset and create data frames directly on import.]()
-* [Save data to file.]()
-* [Check for Duplicate records in the dataset.]()
-* [Apply Union operation on the dataset and order the output by Country Name alphabetically.]()
-* [Use Groupby Query based on treatment.]()
+* [Import the dataset and create data frames directly on import.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-10#import-the-dataset-and-create-data-frames-directly-on-import)
+* [Save data to file.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-10#save-data-to-file)
+* [Check for Duplicate records in the dataset.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-10#check-for-duplicate-records-in-the-dataset)
+* [Apply Union operation on the dataset and order the output by Country Name alphabetically.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-10#apply-union-operation-on-the-dataset-and-order-the-output-by-country-name-alphabetically)
+* [Use Groupby Query based on treatment.](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-10#use-groupby-query-based-on-treatment)
 ### Part –2:
-* [Apply the basic queries related to Joins and aggregate functions (at least 2)]()
-* [Write a query to fetch 13th Row in the dataset.]()
+* [Apply the basic queries related to Joins and aggregate functions (at least 2)](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-10#apply-the-basic-queries-related-to-joins-and-aggregate-functions-at-least-2)
 ## Part-1
 ### Import the dataset and create data frames directly on import.
 * Code:
@@ -67,4 +66,5 @@ ON us.Age = canada.Age
 ```
 * Output
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-10/Documentation/13.PNG)
-### Write a query to fetch 13th Row in the dataset.
+## Bonus
+[https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-10/Code/Bonus%20Question.ipynb](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-10/Code/Bonus%20Question.ipynb)
