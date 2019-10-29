@@ -67,7 +67,7 @@ SELECT us.Age, us.Gender, us.Timestamp
 FROM us JOIN canada
 ON us.Age = canada.Age
 ```
-* Output
+* Output<br>
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-10/Documentation/13.PNG)
 ## Bonus
 [https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-10/Code/Bonus%20Question.ipynb](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-10/Code/Bonus%20Question.ipynb)
