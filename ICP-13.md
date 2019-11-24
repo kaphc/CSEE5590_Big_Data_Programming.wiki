@@ -8,8 +8,8 @@
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-13/4.PNG)
 ### 4.Apply Page Rank algorithm on the dataset.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-13/5.PNG)
-### 5.Save graphs generated to a file.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-13/6.PNG)
+### 5.Save graphs generated to a file.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-13/7.PNG)
 ## ICP-13 BONUS
 ### 1.Apply Label Propagation Algorithm
