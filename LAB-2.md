@@ -11,18 +11,12 @@
 
 
 ## Table of Contents:
-[**1. Objectives**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-2#objectives)<br>
-[question-1]()[question-2]()[question-3]()<br>
+[**1. Objectives:**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-2#1-objectives)<br>
 [**2. Approaches/Methods**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-2#approachesmethods)<br>
-[question-1]()[question-2]()[question-3]()<br>
 [**3. Datasets**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-2#datasets)<br>
-[question-1]()[question-2]()[question-3]()<br>
 [**4. Code Screenshots**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-2#code-screenshots)<br>
-[question-1]()[question-2]()[question-3]()<br>
 [**5. Results/Output Screenshots**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-2#resultsoutput-screenshots)<br>
-[question-1]()[question-2]()[question-3]()<br>
 [**6. Conclusion**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-2#conclusion)<br>
-[question-1]()[question-2]()[question-3]()<br>
 
 ## 1. Objectives
 ### Question-1: Discovering Facebook basic companions: 
