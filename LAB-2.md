@@ -12,11 +12,11 @@
 
 ## Table of Contents:
 [**1. Objectives:**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-2#1-objectives)<br>
-[**2. Approaches/Methods**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-2#approachesmethods)<br>
-[**3. Datasets**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-2#datasets)<br>
-[**4. Code Screenshots**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-2#code-screenshots)<br>
-[**5. Results/Output Screenshots**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-2#resultsoutput-screenshots)<br>
-[**6. Conclusion**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-2#conclusion)<br>
+[**2. Approaches/Methods**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-2#2-approachesmethods)<br>
+[**3. Datasets**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-2#3-datasets)<br>
+[**4. Code Screenshots**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-2#4-code-screenshots)<br>
+[**5. Results/Output Screenshots**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-2#5-resultsoutput-screenshots)<br>
+[**6. Conclusion**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-2#6-conclusion)<br>
 
 ## 1. Objectives
 ### Question-1: Discovering Facebook basic companions: 
