@@ -71,6 +71,21 @@ Subsequent to completing the reducer part the bunch gathers the information and 
 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-08-mapreduce-algorithm.png)
 ### Question-2: Spark Data Frames:
+**DataFrame:**<br>
+* A Data Frame is utilized for putting away information in tables. <br>
+* It is proportionate to a table in a social database yet with more extravagant streamlining. <br>
+* It is an information deliberation and space explicit language (DSL) appropriate to a structure and semi-organized information.<br>* It is an appropriated assortment of information as named section and column. <br>
+* It has a grid like structure whose section might be various sorts (numeric, legitimate, factor, or character ).<br>
+* we can say information outline has a two-dimensional exhibit like structure where every segment contains the estimation of one variable and line contains one lot of qualities for every segment. <br>
+* It joins highlight of rundown and lattices. 
+
+**RDD:**<br>
+* RDD is the portrayal of a lot of records, permanent assortment of items with conveyed registering.<br>
+* RDD is a huge assortment of information or RDD is a variety of reference for apportioned articles. <br>
+* Every single dataset in RDD is consistently divided crosswise over numerous servers with the goal that they can be processed on various hubs of the group. <br>
+* RDDs are flaw tolerant for example self-recouped/recomputed on account of disappointment. <br>
+* The dataset could be information stacked remotely by the clients which can be as JSON document, CSV record, content document or database through JDBC with no particular information structure.<br>
+
 ### Question-3: Spark Streaming TaskPerform:
 ### Question-4: Spark Graphx Task:
 
