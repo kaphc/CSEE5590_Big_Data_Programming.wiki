@@ -107,21 +107,31 @@ The property diagram is a coordinated multigraph which can have numerous edges i
 
 ## 3. Datasets
 ### Question-1: Discovering Facebook basic companions: 
-* Click [here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/code/question-1/facebook_mutual_friends_dataset_1.txt) to see Facebook Friends Dataset.
+* To see the dataset -> [click here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/code/question-1/facebook_mutual_friends_dataset_1.txt) to see Facebook Friends Dataset.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/1.PNG)
 ### Question-2: Spark Data Frames:
-* Click [here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/code/question-2/WorldCups.csv) to see WorldCups Dataset.<br>
+* To see the dataset -> [click here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/code/question-2/WorldCups.csv) to see WorldCups Dataset.<br>
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/2.PNG)
-* Click [here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/code/question-2/WorldCupsMatches.csv) to see WorldCupsMatches Dataset.
+* To see the dataset -> [click here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/code/question-2/WorldCupsMatches.csv) to see WorldCupsMatches Dataset.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/3.PNG)
-* Click [here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/code/question-2/WorldCupsPlayers.csv) to see WorldCupsPlayers Dataset.
+* To see the dataset -> [click here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/code/question-2/WorldCupsPlayers.csv) to see WorldCupsPlayers Dataset.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/4.PNG)
 
 ### Question-3: Spark Streaming TaskPerform:
+We haven't used any specific dataset to perform Spark Streaming we did this from the Streaming Context.
 ### Question-4: Spark Graphx Task:
 
 ## 4. Code Screenshots
 ### Question-1: Discovering Facebook basic companions: 
+#### Map Reduce Diagram:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-1.png)
+#### 1. Mapper (To see the code -> [click here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/code/question-1/FacebookMutualFriends.java))
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-01-mapper.PNG)
+#### 2. Reducer (To see the code -> [click here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/code/question-1/FacebookMutualFriends.java))
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-02-reducer.PNG)
+#### 3. Main Class (To see the code -> [click here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/code/question-1/FacebookMutualFriends.java))
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-03-main-class.PNG)
+
 ### Question-2: Spark Data Frames:
 ### Question-3: Spark Streaming TaskPerform:
 ### Question-4: Spark Graphx Task:
