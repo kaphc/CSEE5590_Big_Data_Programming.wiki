@@ -107,7 +107,16 @@ The property diagram is a coordinated multigraph which can have numerous edges i
 
 ## 3. Datasets
 ### Question-1: Discovering Facebook basic companions: 
+* Click [here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/code/question-1/facebook_mutual_friends_dataset_1.txt) to see Facebook Friends Dataset.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/1.PNG)
 ### Question-2: Spark Data Frames:
+* Click [here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/code/question-2/WorldCups.csv) to see WorldCups Dataset.<br>
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/2.PNG)
+* Click [here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/code/question-2/WorldCupsMatches.csv) to see WorldCupsMatches Dataset.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/3.PNG)
+* Click [here](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/code/question-2/WorldCupsPlayers.csv) to see WorldCupsPlayers Dataset.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/4.PNG)
+
 ### Question-3: Spark Streaming TaskPerform:
 ### Question-4: Spark Graphx Task:
 
