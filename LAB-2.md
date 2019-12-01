@@ -34,7 +34,8 @@ c. Play out any 5 inquiries in Spark RDD's and Spark Data Frames. Think about th
 ### Question-3: Spark Streaming TaskPerform:
 Word-Count on Twitter Streaming Data utilizing Spark.
 ### Question-4: Spark Graphx Task:
-Play out the accompanying tasksa.Perform Page Rankb.State significance of utilizing graphx on the picked dataset.
+a.Perform Page Rank
+b.State significance of utilizing graphx on the picked dataset.
 ## 2. Approaches/Methods
 ## 3. Datasets
 ## 4. Code Screenshots
