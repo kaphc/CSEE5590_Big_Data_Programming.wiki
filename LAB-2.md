@@ -9,7 +9,6 @@
 * Name     : Jayden Tran 
 * Class Id : 27
 
-
 ## Table of Contents:
 [**1. Objectives:**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-2#1-objectives)<br>
 [**2. Approaches/Methods**](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/LAB-2#2-approachesmethods)<br>
