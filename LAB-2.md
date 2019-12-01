@@ -102,6 +102,8 @@ Import the libraries that we'll use as underneath:
 * **Step-3:** The updateStateByKey accepts a capacity as a parameter called the update work. It runs on every thing in RDD and does the ideal rationale. For our situation, we've made an update work called aggregate_tags_count that will entirety all the new_values for each hashtag and add them to the total_sum that is the total over every one of the clumps and spare the information into tags_totals RDD. At that point we do handling on tags_totals RDD in each cluster so as to change over it to temp table utilizing Spark SQL Context and afterward play out a select articulation so as to recover the best ten hashtags with their tallies and put them into hashtag_counts_df information outline.
 
 ### Question-4: Spark Graphx Task:
+GraphX broadens the Spark RDD with a Resilient Distributed Property Graph. 
+The property diagram is a coordinated multigraph which can have numerous edges in parallel. Each edge and vertex has client characterized properties related with it. The parallel edges permit different connections between a similar vertices.
 
 ## 3. Datasets
 ### Question-1: Discovering Facebook basic companions: 
