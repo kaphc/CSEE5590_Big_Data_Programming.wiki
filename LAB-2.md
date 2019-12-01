@@ -70,8 +70,26 @@ Subsequent to completing the reducer part the bunch gathers the information and 
 **OUTPUT:** Result as <Key, Value><br>
 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-08-mapreduce-algorithm.png)
+### Question-2: Spark Data Frames:
+### Question-3: Spark Streaming TaskPerform:
+### Question-4: Spark Graphx Task:
 
 ## 3. Datasets
+### Question-1: Discovering Facebook basic companions: 
+### Question-2: Spark Data Frames:
+### Question-3: Spark Streaming TaskPerform:
+### Question-4: Spark Graphx Task:
+
 ## 4. Code Screenshots
+### Question-1: Discovering Facebook basic companions: 
+### Question-2: Spark Data Frames:
+### Question-3: Spark Streaming TaskPerform:
+### Question-4: Spark Graphx Task:
+
 ## 5. Results/Output Screenshots
+### Question-1: Discovering Facebook basic companions: 
+### Question-2: Spark Data Frames:
+### Question-3: Spark Streaming TaskPerform:
+### Question-4: Spark Graphx Task:
+
 ## 6. Conclusion
