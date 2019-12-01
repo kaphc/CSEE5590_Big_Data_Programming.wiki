@@ -29,7 +29,48 @@ Word-Count on Twitter Streaming Data utilizing Spark.
 ### Question-4: Spark Graphx Task:
 a.Perform Page Rank
 b.State significance of utilizing graphx on the picked dataset.
+
 ## 2. Approaches/Methods
+### Question-1: Discovering Facebook basic companions: 
+Map Reduce calculation is beneficial with regards to process broad quantities of lines of information. It parts input task into tinier and sensible sub-assignments to oversee them in parallel. Guide Reduce calculation essentially sends the handling hub to where the information stands.<br>
+
+**Three Stages of Map Reduce:**<br>
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-04-mapreduce-algorithm.png)<br>
+
+**1) Map Stage**<br> 
+
+Guide Function is the underlying stage in MapReduce Algorithm. 
+At Map stage will tackle key and worth sets as info. <br> 
+A rundown of information is given to mapper class called mapper 
+
+**Splitting** - Takes input dataset and separate the info dataset into little groups.<br> 
+**Mapping** - Takes the splitted dataset and perform required calculation or activity on every one of them. <br> 
+**OUTPUT:** set of key and worth combines as <Key, Value>.<br>
+
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-06-mapreduce-algorithm.png)
+
+**2) Sort and Shuffle Stage**<br> 
+
+Rearrange and Sort is the second stage in MapReduce Algorithm. <br> 
+This Shuffle and Sort is additionally called as "Join Function"<br> 
+The yield from the mapper class is taken as information and sort and mix them. <br> 
+
+**Merging** - Find and union all key and worth sets which all have same key.<br> 
+**Sorting** - Sort the entirety of the key and worth combines by keys.<br> 
+**OUTPUT:** gathering of key and worth matches as <Key, List<Value>><br>
+
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-07-mapreduce-algorithm.png)
+
+**3) Reduce Stage**<br> 
+
+Reducer is the last stage in MapReduce Algorithm.<br> 
+Takes rundown of arranged sets of <Key, List<Value>><br> 
+Subsequent to completing the reducer part the bunch gathers the information and send the information back to hadoop server.<br> 
+
+**OUTPUT:** Result as <Key, Value><br>
+
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-08-mapreduce-algorithm.png)
+
 ## 3. Datasets
 ## 4. Code Screenshots
 ## 5. Results/Output Screenshots
