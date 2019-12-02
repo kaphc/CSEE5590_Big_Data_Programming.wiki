@@ -223,7 +223,7 @@ We haven't used any specific dataset to perform Spark Streaming we did this from
 ### Question-2: Spark Data Frames:
 RESULTS ARE SHOWN ABOVE
 ### Question-3: Spark Streaming TaskPerform:
-![](https://raw.githubusercontent.com/kaphc/CSEE5590_Big_Data_Programming/master/LAB-1/Documentation/55.PNG)
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/55.PNG)
 ### Question-4: Spark Graphx Task:
 #### Page Rank Vertices.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/53.PNG)
