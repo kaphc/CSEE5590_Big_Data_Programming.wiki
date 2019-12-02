@@ -133,74 +133,65 @@ We haven't used any specific dataset to perform Spark Streaming we did this from
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-03-main-class.PNG)
 
 ### Question-2: Spark Data Frames:
-#### 
+#### Step-1: Importing Libraries:
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/5.PNG)
-#### 
+#### Step-2: Creating Spark Session:
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/6.PNG)
-#### 
+#### Step-3: Creating Spark Dataframe:
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/7.PNG)
-#### 
+#### Step-4: Verifying Spark Dataframe:
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/8.PNG)
-#### 
+#### Query-1: Renaming Column Names.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/9.PNG)
-#### 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/10.PNG)
-#### 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/11.PNG)
-#### 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/12.PNG)
-#### 
+#### Query-2: Changing Datatypes of Dataframe.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/13.PNG)
-#### 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/14.PNG)
-#### 
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/15.PNG)
-#### 
+#### Query-3: Select year from the dataframe.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/15.PNG) 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/16.PNG)
-#### 
+#### Query-4: Print number of matches where Czechoslovakia and Italy played for finals and semi-finals.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/17.PNG)
-#### 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/18.PNG)
-#### 
+#### Query-5: Print top 10 matches played in the year of 2014 and 2013.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/19.PNG)
-#### 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/20.PNG)
-#### 
+#### Query-6: Number of matches played in the year of 2014 and 2013.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/21.PNG)
-#### 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/22.PNG)
-#### 
+#### Query-7: Number of matches played in each city.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/23.PNG)
-#### 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/24.PNG)
-#### 
+#### Query-8: Maximum number of goals scored by the Home Team.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/25.PNG)
-#### 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/26.PNG)
-#### 
+#### Query-9: Order by sum of away team goals.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/27.PNG)
-#### 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/28.PNG)
-#### 
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/29.PNG)
-#### 
+#### Query-10: CrossTab on the columns Year, Home_Team and Stage.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/29.PNG) 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/30.PNG)
-#### 
+#### Creating SparkContext for WorldCups
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/31.PNG)
-#### 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/32.PNG)
-#### 
+#### Changing the Schema
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/33.PNG)
-#### 
+#### Query-1: Order by goals scored by each country.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/34.PNG)
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/35.PNG)
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/36.PNG)
+#### Query-2: Details of years starting from 2010.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/37.PNG)
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/38.PNG)
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/39.PNG)
+#### Query-3: Select year, country and place where the place is third and order by year.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/39.PNG) 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/40.PNG)
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/41.PNG)
+#### Query-4: Max number of goals scored.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/41.PNG) 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/42.PNG)
+#### Query-5: 2010 World cup statistics.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/43.PNG)
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/44.PNG)
 
