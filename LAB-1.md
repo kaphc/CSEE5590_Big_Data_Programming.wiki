@@ -235,4 +235,4 @@ After finishing the reducer part the cluster collects the data and send the data
 
 
 ## Conclusion
-In this Lab Assignment we were able to revise ICP-1 to ICP-7. This lab assignment made us to understand Hive, Solr and MapReduce concepts.
+In this Lab Assignment we were able to revise ICP-1 to ICP-7 from module-1. This lab assignment made us to understand Hive, Solr and MapReduce concepts.
