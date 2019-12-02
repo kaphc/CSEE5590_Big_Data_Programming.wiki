@@ -56,7 +56,7 @@ A list of data is given to mapper class called mapper
 
 **OUTPUT:** set of key and value pairs as <Key, Value>.<br>
 
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-06-mapreduce-algorithm.png | width=100)
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-1/Documentation/q1-06-mapreduce-algorithm.png)
 
 **2) Sort & Shuffle Stage**<br>
 Shuffle and Sort is the second phase in MapReduce Algorithm. <br>
