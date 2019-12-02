@@ -233,4 +233,8 @@ RESULTS ARE SHOWN ABOVE
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/54.PNG)
 
 ## 6. Conclusion
-In this Lab Assignment we were able to revise ICP-1 to ICP-7 from module-2. This lab assignment made us to understand Hive, Solr and MapReduce concepts.
+In this Lab Assignment we were able to revise ICP-1 to ICP-7 from module-2. This lab assignment made us to understand
+* Spark Programming with RDD and Dataframe and SQL
+* Spark Streaming and Data Analysis
+* Spark GraphX and Graph Analysis
+* Spark GraphX Algorithms
