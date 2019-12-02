@@ -196,6 +196,23 @@ We haven't used any specific dataset to perform Spark Streaming we did this from
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/44.PNG)
 
 ### Question-3: Spark Streaming TaskPerform:
+#### Twitter Streaming to TCP:
+#### Getting tweets from twitter streaming.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/45.PNG)
+#### Sending tweets to Spark:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/46.PNG)
+#### Streaming to TCP:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/47.PNG)
+#### TCP to Spark Streaming:
+#### Creating SparkContext and SparkStreamingContext:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/48.PNG)
+#### Aggregating the tags count:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/49.PNG)
+#### Getting SQL context instance:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/50.PNG)
+#### Processing each RDD:
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/51.PNG)
+
 ### Question-4: Spark Graphx Task:
 
 ## 5. Results/Output Screenshots
