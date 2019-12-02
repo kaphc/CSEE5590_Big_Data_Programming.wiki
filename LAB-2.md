@@ -27,7 +27,7 @@ c. Play out any 5 inquiries in Spark RDD's and Spark Data Frames. Think about th
 ### Question-3: Spark Streaming TaskPerform:
 Word-Count on Twitter Streaming Data utilizing Spark.
 ### Question-4: Spark Graphx Task:
-a.Perform Page Rank
+a.Perform Page Rank<br>
 b.State significance of utilizing graphx on the picked dataset.
 
 ## 2. Approaches/Methods
@@ -214,11 +214,21 @@ We haven't used any specific dataset to perform Spark Streaming we did this from
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/51.PNG)
 
 ### Question-4: Spark Graphx Task:
+#### Creating spark dataframe for world game.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/52.PNG)
 
 ## 5. Results/Output Screenshots
 ### Question-1: Discovering Facebook basic companions: 
+![](https://raw.githubusercontent.com/kaphc/CSEE5590_Big_Data_Programming/master/LAB-1/Documentation/q1-o2.PNG)
 ### Question-2: Spark Data Frames:
+RESULTS ARE SHOWN ABOVE
 ### Question-3: Spark Streaming TaskPerform:
+![](https://raw.githubusercontent.com/kaphc/CSEE5590_Big_Data_Programming/master/LAB-1/Documentation/55.PNG)
 ### Question-4: Spark Graphx Task:
+#### Page Rank Vertices.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/53.PNG)
+#### Page Rank Edges.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/LAB-2/documentation/54.PNG)
 
 ## 6. Conclusion
+In this Lab Assignment we were able to revise ICP-1 to ICP-7 from module-2. This lab assignment made us to understand Hive, Solr and MapReduce concepts.
