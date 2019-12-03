@@ -7,7 +7,7 @@ Write a spark word count program of Spark Streaming received from a data server 
 ## Spark Streaming using Log File Generator
 ## a. Log File Generator
 #### Step-1: Importing necessary libraries.
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-11/documentation/1.PNG)
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/blob/master/ICP-11/documentation/1.PNG)
 #### Step-2: Creating log files from "lorem.txt.txt" and write them into logs folder.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-11/documentation/2.PNG)
 #### Step-3: Output of logs folder.
