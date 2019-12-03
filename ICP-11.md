@@ -46,3 +46,18 @@ Write a spark word count program of Spark Streaming received from a data server 
 * Using groupByKey -> mapValues(list)
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-11/documentation/16.PNG)
 ## **Bonus:** Spark Streaming for Character Frequency using TCP Socket
+#### Step-1: Importing necessary libraries.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-11/documentation/17.PNG)
+#### Step-2: Creating spark context and spark streaming context. 
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-11/documentation/18.PNG)
+#### Step-3: Reading the log files from the "logs" folder to spark streaming context.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-11/documentation/19.PNG)
+#### Step-4: 
+* Using flatMap -> Split each word by " ".
+* Using map -> Each word to len(word), word
+* Using groupByKey -> mapValues(list)
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-11/documentation/20.PNG)
+#### Step-5: Printing the reduced data.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-11/documentation/21.PNG)
+#### Step-6: Output of the above code.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-11/documentation/22.PNG)
