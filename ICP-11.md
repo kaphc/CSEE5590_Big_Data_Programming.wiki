@@ -25,13 +25,13 @@ Write a spark word count program of Spark Streaming received from a data server 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-11/documentation/9.PNG)
 #### Step-6: Output of the above code.
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-11/documentation/10.PNG)
-#### Step-:
-#### Step-:
-#### Step-:
-#### Step-:
-#### Step-:
-#### Step-:
-#### Step-:
-![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-11/documentation/1.PNG)
 ## Spark Streaming for TCP Socket
+## a. Creating TCP streaming
+#### Step-1:
+#### Step-2:
+#### Step-3:
+#### Step-4:
+#### Step-5:
+#### Step-6:
+#### Step-7:
 ## Spark Streaming for Character Frequency using TCP Socket
