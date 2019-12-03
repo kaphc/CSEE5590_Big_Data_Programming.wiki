@@ -1,9 +1,9 @@
 ## Table of Contents:
-* #### Spark Streaming using Log File Generator:<br>
+* #### [Spark Streaming using Log File Generator:](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-11#spark-streaming-using-log-file-generator-1)<br>
 Spark Streaming using log file generator. Use the instructions in the slides
-* #### Spark Streaming for TCP Socket: <br>
+* #### [Spark Streaming for TCP Socket:](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-11#spark-streaming-for-tcp-socket) <br>
 Write a spark word count program of Spark Streaming received from a data server listening on a TCP socket.
-* #### **Bonus:** Spark Streaming for Character Frequency using TCP Socket
+* #### [**Bonus:** Spark Streaming for Character Frequency using TCP Socket](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-11#bonus-spark-streaming-for-character-frequency-using-tcp-socket-1)
 ## Spark Streaming using Log File Generator
 ## a. Log File Generator
 #### Step-1: Importing necessary libraries.
