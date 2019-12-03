@@ -45,4 +45,4 @@ Write a spark word count program of Spark Streaming received from a data server 
 * Using map -> Each word to len(word), word
 * Using groupByKey -> mapValues(list)
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-11/documentation/16.PNG)
-## Spark Streaming for Character Frequency using TCP Socket
+## **Bonus:** Spark Streaming for Character Frequency using TCP Socket
