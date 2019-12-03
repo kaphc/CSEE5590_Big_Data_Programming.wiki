@@ -27,11 +27,22 @@ Write a spark word count program of Spark Streaming received from a data server 
 ![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-11/documentation/10.PNG)
 ## Spark Streaming for TCP Socket
 ## a. Creating TCP streaming
-#### Step-1:
-#### Step-2:
-#### Step-3:
-#### Step-4:
-#### Step-5:
-#### Step-6:
-#### Step-7:
+#### Step-1: Importing necessary libraries.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-11/documentation/11.PNG)
+#### Step-2: Setting up the TCP connection on port number "5555".
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-11/documentation/12.PNG)
+#### Step-3: Reading "lorem.txt.txt" and sending the read data into TCP connection.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-11/documentation/13.PNG)
+## b. Creating TCP streaming
+#### Step-1: Importing necessary libraries.
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-11/documentation/14.PNG)
+#### Step-2: Creating spark context and spark streaming context. Listening to port number "5555".
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-11/documentation/15.PNG)
+#### Step-3: 
+* Using flatMap -> Split each word by " ".
+* Using map -> make it to (word,1).
+* Using reduceByKey -> x, y: x+y. 
+* Using map -> Each word to len(word), word
+* Using groupByKey -> mapValues(list)
+![](https://github.com/kaphc/CSEE5590_Big_Data_Programming/tree/master/ICP-11/documentation/16.PNG)
 ## Spark Streaming for Character Frequency using TCP Socket
