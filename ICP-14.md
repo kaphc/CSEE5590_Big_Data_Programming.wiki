@@ -1,4 +1,5 @@
 ## Table of Contents:
+* [a](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-14#a-na%C3%AFve-bayes)
 ## 1.Classification:
 #### Datasets:
 * [https://archive.ics.uci.edu/ml/datasets/Acute+Inflammations](https://archive.ics.uci.edu/ml/datasets/Acute+Inflammations)
