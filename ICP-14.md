@@ -1,13 +1,13 @@
 ## Table of Contents:
-#### 1.Classification:
-* [a. Naïve Bayes]()
-* [b.Decision Tree]()
-* [c.Random Forest]()
-#### 2.Clustering:
-* [a.KMeans]()
-#### 3.Regression:
-* [a.Linear Regression]()
-* [b.Logistic Regression]()
+1.Classification:<br>
+[a. Naïve Bayes](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-14#a-na%C3%AFve-bayes)<br>
+[b.Decision Tree](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-14#bdecision-tree)<br>
+[c.Random Forest](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-14#crandom-forest)<br>
+2.Clustering:<br>
+[a.KMeans](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-14#akmeans)<br>
+3.Regression:<br>
+[a.Linear Regression](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-14#alinear-regression)<br>
+[b.Logistic Regression](https://github.com/kaphc/CSEE5590_Big_Data_Programming/wiki/ICP-14#blogistic-regression)<br>
 ## 1.Classification:
 #### Datasets:
 * [https://archive.ics.uci.edu/ml/datasets/Acute+Inflammations](https://archive.ics.uci.edu/ml/datasets/Acute+Inflammations)
